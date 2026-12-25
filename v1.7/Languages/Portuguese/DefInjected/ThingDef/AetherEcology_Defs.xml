@@ -1,0 +1,15 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LanguageData>
+  <TM_AE_AnimaFrond.label>fronde de anima</TM_AE_AnimaFrond.label>
+  <TM_AE_AnimaFrond.description>Frondes luminosas de feto impregnadas de Graça de Anima. Usadas como reagente apaziguador e para melhorar as receitas de RWoM: Aether Medicine.</TM_AE_AnimaFrond.description>
+  <TM_AE_AnimaFern.label>feto de anima</TM_AE_AnimaFern.label>
+  <TM_AE_AnimaFern.description>Cresce mais depressa em Graça de Anima (+65%) e purifica suavemente o Miasma Necrótico em redor. Produz frondes de anima.</TM_AE_AnimaFern.description>
+  <TM_AE_Wildbloom.label>flor-selvagem</TM_AE_Wildbloom.label>
+  <TM_AE_Wildbloom.description>Flor púrpura que acelera em Éter selvagem (+75%). Na colheita fornece magicita em bruto; durante surtos intensos pode libertar faíscas.</TM_AE_Wildbloom.description>
+  <TM_AE_MiasmaCap.label>cogumelo de miasma</TM_AE_MiasmaCap.label>
+  <TM_AE_MiasmaCap.description>Fungo necrótico que se alimenta de miasma em vez de luz (+80%). Na colheita produz um cristal de mana necrótico.</TM_AE_MiasmaCap.description>
+  <TM_AE_VoidTendril.label>gavinha do vazio</TM_AE_VoidTendril.label>
+  <TM_AE_VoidTendril.description>Arbusto cristalino que cresce em Névoa do Vazio ou vácuo antimágico (+75%). Produz um cristal de mana do vazio.</TM_AE_VoidTendril.description>
+  <TM_AE_ResonancePlanter.label>floreira ressonante</TM_AE_ResonancePlanter.label>
+  <TM_AE_ResonancePlanter.description>Floreira de pedra com runas de latão que acelera o crescimento da flora de Éter em +25% num raio de 2 células.</TM_AE_ResonancePlanter.description>
+</LanguageData>

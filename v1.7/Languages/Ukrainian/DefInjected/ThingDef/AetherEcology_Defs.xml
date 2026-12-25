@@ -1,0 +1,15 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LanguageData>
+  <TM_AE_AnimaFrond.label>лист Аніми</TM_AE_AnimaFrond.label>
+  <TM_AE_AnimaFrond.description>Світні вайї папороті, просякнуті благодаттю Аніми. Використовується як заспокійливий реагент і покращує рецепти RWoM: Aether Medicine.</TM_AE_AnimaFrond.description>
+  <TM_AE_AnimaFern.label>аніма-папороть</TM_AE_AnimaFern.label>
+  <TM_AE_AnimaFern.description>Росте швидше в благодаті Аніми (+65%) і м’яко очищує некротичні міазми довкола. Дає листя Аніми.</TM_AE_AnimaFern.description>
+  <TM_AE_Wildbloom.label>дикоцвіт</TM_AE_Wildbloom.label>
+  <TM_AE_Wildbloom.description>Пурпурова квітка, що прискорює ріст у дикому ефірі (+75%). Під час збору дає сирий магицит; за сильного сплеску можливі іскри.</TM_AE_Wildbloom.description>
+  <TM_AE_MiasmaCap.label>тлінник</TM_AE_MiasmaCap.label>
+  <TM_AE_MiasmaCap.description>Некротичний гриб, що живиться міазмами замість світла (+80%). Під час збору дає некротичний кристал мани.</TM_AE_MiasmaCap.description>
+  <TM_AE_VoidTendril.label>порожнечна лоза</TM_AE_VoidTendril.label>
+  <TM_AE_VoidTendril.description>Кристалічний чагарник, що росте в серпанку Порожнечі або антимагічному вакуумі (+75%). Дає кристал мани Порожнечі.</TM_AE_VoidTendril.description>
+  <TM_AE_ResonancePlanter.label>діжка-резонатор</TM_AE_ResonancePlanter.label>
+  <TM_AE_ResonancePlanter.description>Кам’яна діжка з латунними рунами, що прискорює ріст ефірної флори на +25% у радіусі 2 клітинок.</TM_AE_ResonancePlanter.description>
+</LanguageData>

@@ -1,0 +1,15 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LanguageData>
+  <TM_AE_AnimaFrond.label>アニマの葉</TM_AE_AnimaFrond.label>
+  <TM_AE_AnimaFrond.description>アニマの恩寵を宿した発光するシダの葉。鎮静試薬として使用でき、RWoM: Aether Medicineのレシピを強化します。</TM_AE_AnimaFrond.description>
+  <TM_AE_AnimaFern.label>アニマシダ</TM_AE_AnimaFern.label>
+  <TM_AE_AnimaFern.description>アニマの恩寵下でより速く育ち（+65%）、周囲の死霊瘴気を穏やかに浄化します。アニマの葉が収穫できます。</TM_AE_AnimaFern.description>
+  <TM_AE_Wildbloom.label>ワイルドブルーム</TM_AE_Wildbloom.label>
+  <TM_AE_Wildbloom.description>野生エーテル下で成長が加速する紫色の花（+75%）。収穫すると生マジサイトが得られますが、強い高潮時には火花が散ることがあります。</TM_AE_Wildbloom.description>
+  <TM_AE_MiasmaCap.label>瘴気タケ</TM_AE_MiasmaCap.label>
+  <TM_AE_MiasmaCap.description>光の代わりに死霊瘴気を糧に育つキノコ（+80%）。収穫すると死霊のマナ結晶が得られます。</TM_AE_MiasmaCap.description>
+  <TM_AE_VoidTendril.label>虚空ツル</TM_AE_VoidTendril.label>
+  <TM_AE_VoidTendril.description>虚空霞や反魔法真空の中で育つ結晶性の低木（+75%）。虚空のマナ結晶が得られます。</TM_AE_VoidTendril.description>
+  <TM_AE_ResonancePlanter.label>共鳴プランター</TM_AE_ResonancePlanter.label>
+  <TM_AE_ResonancePlanter.description>真鍮のルーンを刻んだ石造のプランター。半径2セル内のエーテル植物の成長速度を +25% 促進します。</TM_AE_ResonancePlanter.description>
+</LanguageData>

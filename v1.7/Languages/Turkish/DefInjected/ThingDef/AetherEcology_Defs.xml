@@ -1,0 +1,15 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LanguageData>
+  <TM_AE_AnimaFrond.label>anima yaprağı</TM_AE_AnimaFrond.label>
+  <TM_AE_AnimaFrond.description>Anima Lütfu sinmiş parlayan eğrelti otu yaprakları. Yatıştırıcı bir reaktif olarak kullanılır ve RWoM: Aether Medicine tariflerini geliştirir.</TM_AE_AnimaFrond.description>
+  <TM_AE_AnimaFern.label>anima eğrelti otu</TM_AE_AnimaFern.label>
+  <TM_AE_AnimaFern.description>Anima Lütfu içinde daha hızlı büyür (+%65) ve çevresindeki Nekrotik Miazmayı nazikçe temizler. Anima yaprağı verir.</TM_AE_AnimaFern.description>
+  <TM_AE_Wildbloom.label>vahşi çiçek</TM_AE_Wildbloom.label>
+  <TM_AE_Wildbloom.description>Vahşi Eterde daha hızlı büyüyen mor çiçek (+%75). Hasat edildiğinde ham majisit verir; güçlü dalgalanmalarda kıvılcımlar çıkabilir.</TM_AE_Wildbloom.description>
+  <TM_AE_MiasmaCap.label>miazma mantarı</TM_AE_MiasmaCap.label>
+  <TM_AE_MiasmaCap.description>Işık yerine miazmayla beslenen nekrotik mantar (+%80). Hasat edildiğinde Nekrotik Mana Kristali verir.</TM_AE_MiasmaCap.description>
+  <TM_AE_VoidTendril.label>hiçlik sarmaşığı</TM_AE_VoidTendril.label>
+  <TM_AE_VoidTendril.description>Hiçlik Sisi veya antibüyü vakumunda yetişen kristalimsi çalı (+%75). Hiçlik Mana Kristali verir.</TM_AE_VoidTendril.description>
+  <TM_AE_ResonancePlanter.label>rezonans saksısı</TM_AE_ResonancePlanter.label>
+  <TM_AE_ResonancePlanter.description>2 kare yarıçapında Eter bitki örtüsünün büyümesini +%25 hızlandıran pirinç rünlü taş saksı.</TM_AE_ResonancePlanter.description>
+</LanguageData>

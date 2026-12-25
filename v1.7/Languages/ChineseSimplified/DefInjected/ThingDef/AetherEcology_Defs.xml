@@ -1,0 +1,15 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LanguageData>
+  <TM_AE_AnimaFrond.label>灵树蕨叶</TM_AE_AnimaFrond.label>
+  <TM_AE_AnimaFrond.description>浸润仙灵恩泽的发光蕨叶。用作安神试剂，并可增强 RWoM: Aether Medicine 的配方效果。</TM_AE_AnimaFrond.description>
+  <TM_AE_AnimaFern.label>灵树蕨</TM_AE_AnimaFern.label>
+  <TM_AE_AnimaFern.description>在仙灵恩泽中生长更快（+65%），并温和净化周围的死灵瘴气。可收获灵树蕨叶。</TM_AE_AnimaFern.description>
+  <TM_AE_Wildbloom.label>狂野花</TM_AE_Wildbloom.label>
+  <TM_AE_Wildbloom.description>在狂野以太中加速生长的紫色花卉（+75%）。收获时产出原矿魔石；在强烈涌动中可能迸发火花。</TM_AE_Wildbloom.description>
+  <TM_AE_MiasmaCap.label>瘴菇</TM_AE_MiasmaCap.label>
+  <TM_AE_MiasmaCap.description>不依赖光照、以死灵瘴气为食的真菌（+80%）。收获时产出死灵魔力水晶。</TM_AE_MiasmaCap.description>
+  <TM_AE_VoidTendril.label>虚空藤</TM_AE_VoidTendril.label>
+  <TM_AE_VoidTendril.description>在虚空迷雾或反魔力真空中生长的晶质灌木（+75%）。可收获虚空魔力水晶。</TM_AE_VoidTendril.description>
+  <TM_AE_ResonancePlanter.label>共鸣花盆</TM_AE_ResonancePlanter.label>
+  <TM_AE_ResonancePlanter.description>刻有黄铜符文的石制花盆，使半径 2 格内的以太植物生长速度提升 +25%。</TM_AE_ResonancePlanter.description>
+</LanguageData>

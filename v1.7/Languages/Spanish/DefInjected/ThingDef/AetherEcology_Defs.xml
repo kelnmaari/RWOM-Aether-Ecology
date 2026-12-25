@@ -1,0 +1,15 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LanguageData>
+  <TM_AE_AnimaFrond.label>fronda de ánima</TM_AE_AnimaFrond.label>
+  <TM_AE_AnimaFrond.description>Frondas luminosas de helecho impregnadas con Gracia de Ánima. Se usa como reactivo calmante y mejora las recetas de RWoM: Aether Medicine.</TM_AE_AnimaFrond.description>
+  <TM_AE_AnimaFern.label>helecho de ánima</TM_AE_AnimaFern.label>
+  <TM_AE_AnimaFern.description>Crece más rápido en Gracia de Ánima (+65%) y purifica suavemente el Miasma necrótico cercano. Produce frondas de ánima.</TM_AE_AnimaFern.description>
+  <TM_AE_Wildbloom.label>flor salvaje</TM_AE_Wildbloom.label>
+  <TM_AE_Wildbloom.description>Una flor púrpura que acelera su crecimiento en Éter salvaje (+75%). Al cosecharse produce magicita en bruto; durante oleadas fuertes puede soltar chispas.</TM_AE_Wildbloom.description>
+  <TM_AE_MiasmaCap.label>hongo de miasma</TM_AE_MiasmaCap.label>
+  <TM_AE_MiasmaCap.description>Un hongo necrótico que se alimenta de miasma en lugar de luz (+80%). Al cosecharse produce un cristal de maná necrótico.</TM_AE_MiasmaCap.description>
+  <TM_AE_VoidTendril.label>enredadera del vacío</TM_AE_VoidTendril.label>
+  <TM_AE_VoidTendril.description>Un arbusto cristalino que prospera en Bruma del vacío o en vacío antimágico (+75%). Produce un cristal de maná del vacío.</TM_AE_VoidTendril.description>
+  <TM_AE_ResonancePlanter.label>macetero resonante</TM_AE_ResonancePlanter.label>
+  <TM_AE_ResonancePlanter.description>Macetero de piedra grabado con runas de latón que acelera el crecimiento de la flora etérea en un +25% en un radio de 2 casillas.</TM_AE_ResonancePlanter.description>
+</LanguageData>
