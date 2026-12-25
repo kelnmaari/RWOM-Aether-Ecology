@@ -1,0 +1,173 @@
+<?xml version="1.0" encoding="utf-8"?>
+<Defs>
+  <ThingDef ParentName="ResourceBase">
+    <defName>TM_AE_AnimaFrond</defName>
+    <label>anima frond</label>
+    <description>Luminous fern fronds infused with Anima Grace. Used as a calming herbal reagent, and doubles as an enhanced ingredient in RWoM: Aether Medicine.</description>
+    <graphicData>
+      <texPath>Things/Item/AetherEcology/AnimaFrond</texPath>
+      <graphicClass>Graphic_Single</graphicClass>
+    </graphicData>
+    <statBases>
+      <MarketValue>4.5</MarketValue>
+      <Mass>0.03</Mass>
+      <Flammability>0.6</Flammability>
+      <DeteriorationRate>2.0</DeteriorationRate>
+    </statBases>
+    <thingCategories>
+      <li>PlantMatter</li>
+    </thingCategories>
+    <stackLimit>75</stackLimit>
+  </ThingDef>
+
+  <ThingDef Name="TM_AE_FloraBase" ParentName="PlantBase" Abstract="True">
+    <thingClass>TorannMagic.AetherEcology.Plant_AetherFlora</thingClass>
+    <altitudeLayer>LowPlant</altitudeLayer>
+    <statBases>
+      <MaxHitPoints>90</MaxHitPoints>
+      <Flammability>0.8</Flammability>
+      <Nutrition>0.15</Nutrition>
+    </statBases>
+    <plant>
+      <sowWork>220</sowWork>
+      <sowTags>
+        <li>Ground</li>
+        <li>Hydroponic</li>
+      </sowTags>
+      <topWindExposure>0.15</topWindExposure>
+      <visualSizeRange>0.55~1.05</visualSizeRange>
+      <wildOrder>2</wildOrder>
+    </plant>
+  </ThingDef>
+
+  <ThingDef ParentName="TM_AE_FloraBase">
+    <defName>TM_AE_AnimaFern</defName>
+    <label>anima fern</label>
+    <description>A luminous emerald fern that thrives in Anima Grace air (+65% growth) and gently neutralizes Necrotic Miasma around it. Harvests into Anima Fronds.</description>
+    <graphicData>
+      <texPath>Things/Plant/AetherEcology/AnimaFern</texPath>
+      <graphicClass>Graphic_Single</graphicClass>
+    </graphicData>
+    <plant>
+      <growDays>5.5</growDays>
+      <growMinGlow>0.2</growMinGlow>
+      <harvestYield>6</harvestYield>
+      <harvestedThingDef>TM_AE_AnimaFrond</harvestedThingDef>
+      <fertilitySensitivity>0.7</fertilitySensitivity>
+    </plant>
+    <modExtensions>
+      <li Class="TorannMagic.AetherEcology.AetherFloraExtension">
+        <preferredImpuritySlot>2</preferredImpuritySlot>
+        <minPreferredStrength>0.04</minPreferredStrength>
+        <affinityGrowthMult>1.65</affinityGrowthMult>
+        <baseGrowthMult>0.85</baseGrowthMult>
+        <purifiesNecrotic>true</purifiesNecrotic>
+      </li>
+    </modExtensions>
+  </ThingDef>
+
+  <ThingDef ParentName="TM_AE_FloraBase">
+    <defName>TM_AE_Wildbloom</defName>
+    <label>wildbloom</label>
+    <description>A crackling violet blossom that thrives in Wild Surge currents (+75% growth). Yields Raw Magicyte when harvested, with a small spark risk in heavy surge air.</description>
+    <graphicData>
+      <texPath>Things/Plant/AetherEcology/Wildbloom</texPath>
+      <graphicClass>Graphic_Single</graphicClass>
+    </graphicData>
+    <plant>
+      <growDays>6.5</growDays>
+      <growMinGlow>0.25</growMinGlow>
+      <harvestYield>5</harvestYield>
+      <harvestedThingDef>RawMagicyte</harvestedThingDef>
+      <fertilitySensitivity>0.5</fertilitySensitivity>
+    </plant>
+    <modExtensions>
+      <li Class="TorannMagic.AetherEcology.AetherFloraExtension">
+        <preferredImpuritySlot>1</preferredImpuritySlot>
+        <minPreferredStrength>0.05</minPreferredStrength>
+        <affinityGrowthMult>1.75</affinityGrowthMult>
+        <baseGrowthMult>0.80</baseGrowthMult>
+        <wildSparkChance>0.08</wildSparkChance>
+      </li>
+    </modExtensions>
+  </ThingDef>
+
+  <ThingDef ParentName="TM_AE_FloraBase">
+    <defName>TM_AE_MiasmaCap</defName>
+    <label>miasma cap</label>
+    <description>A pale necrotic fungus that grows in darkness and feeds on Necrotic Miasma (+80% growth). Yields a Necrotic Mana Crystal shard.</description>
+    <graphicData>
+      <texPath>Things/Plant/AetherEcology/MiasmaCap</texPath>
+      <graphicClass>Graphic_Single</graphicClass>
+    </graphicData>
+    <plant>
+      <growDays>8.0</growDays>
+      <growMinGlow>0.0</growMinGlow>
+      <harvestYield>1</harvestYield>
+      <harvestedThingDef>TM_ManaCrystal_Necrotic</harvestedThingDef>
+      <fertilitySensitivity>0.4</fertilitySensitivity>
+      <cavePlant>false</cavePlant>
+    </plant>
+    <modExtensions>
+      <li Class="TorannMagic.AetherEcology.AetherFloraExtension">
+        <preferredImpuritySlot>0</preferredImpuritySlot>
+        <minPreferredStrength>0.05</minPreferredStrength>
+        <affinityGrowthMult>1.80</affinityGrowthMult>
+        <baseGrowthMult>0.70</baseGrowthMult>
+      </li>
+    </modExtensions>
+  </ThingDef>
+
+  <ThingDef ParentName="TM_AE_FloraBase">
+    <defName>TM_AE_VoidTendril</defName>
+    <label>void tendril</label>
+    <description>A crystalline obsidian shrub that thrives in Void Haze or low-density anti-magic pockets (+75% growth). Yields a Void Mana Crystal shard.</description>
+    <graphicData>
+      <texPath>Things/Plant/AetherEcology/VoidTendril</texPath>
+      <graphicClass>Graphic_Single</graphicClass>
+    </graphicData>
+    <plant>
+      <growDays>9.0</growDays>
+      <growMinGlow>0.0</growMinGlow>
+      <harvestYield>1</harvestYield>
+      <harvestedThingDef>TM_ManaCrystal_Void</harvestedThingDef>
+      <fertilitySensitivity>0.35</fertilitySensitivity>
+    </plant>
+    <modExtensions>
+      <li Class="TorannMagic.AetherEcology.AetherFloraExtension">
+        <preferredImpuritySlot>3</preferredImpuritySlot>
+        <minPreferredStrength>0.05</minPreferredStrength>
+        <affinityGrowthMult>1.75</affinityGrowthMult>
+        <baseGrowthMult>0.65</baseGrowthMult>
+      </li>
+    </modExtensions>
+  </ThingDef>
+
+  <ThingDef ParentName="BuildingBase">
+    <defName>TM_AE_ResonancePlanter</defName>
+    <label>resonance planter</label>
+    <description>A carved stone-and-brass planter conduit that draws gentle Aether into nearby soil, boosting Aether flora growth by +25% within 2 tiles.</description>
+    <thingClass>TorannMagic.AetherEcology.Building_ResonancePlanter</thingClass>
+    <tickerType>Long</tickerType>
+    <graphicData>
+      <texPath>Buildings/AetherEcology/ResonancePlanter</texPath>
+      <graphicClass>Graphic_Single</graphicClass>
+      <drawSize>(1.05,1.05)</drawSize>
+    </graphicData>
+    <altitudeLayer>Building</altitudeLayer>
+    <passability>PassThroughOnly</passability>
+    <pathCost>25</pathCost>
+    <fillPercent>0.25</fillPercent>
+    <statBases>
+      <MaxHitPoints>150</MaxHitPoints>
+      <WorkToBuild>900</WorkToBuild>
+      <Flammability>0.1</Flammability>
+    </statBases>
+    <costList>
+      <BlocksGranite>25</BlocksGranite>
+      <RawMagicyte>20</RawMagicyte>
+    </costList>
+    <designationCategory>TM_RWoM</designationCategory>
+    <specialDisplayRadius>2.8</specialDisplayRadius>
+  </ThingDef>
+</Defs>

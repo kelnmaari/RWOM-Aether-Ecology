@@ -1,0 +1,36 @@
+<?xml version="1.0" encoding="utf-8"?>
+<ModMetaData>
+  <name>RWoM: Aether Ecology</name>
+  <author>HUGINN (RWoM original author: Torann)</author>
+  <packageId>huginn.rwom.aetherecology</packageId>
+  <supportedVersions>
+    <li>1.7</li>
+  </supportedVersions>
+  <modVersion>1.7.2.0</modVersion>
+  <modDependencies>
+    <li>
+      <packageId>brrainz.harmony</packageId>
+      <displayName>Harmony</displayName>
+      <steamWorkshopUrl>steam://url/CommunityFilePage/2009463077</steamWorkshopUrl>
+    </li>
+    <li>
+      <packageId>Torann.ARimworldOfMagic</packageId>
+      <displayName>A RimWorld of Magic: Aetheric</displayName>
+      <steamWorkshopUrl>steam://url/CommunityFilePage/3823345404</steamWorkshopUrl>
+    </li>
+  </modDependencies>
+  <loadAfter>
+    <li>brrainz.harmony</li>
+    <li>huginn.rwom.core</li>
+    <li>Torann.ARimworldOfMagic</li>
+  </loadAfter>
+  <description>[b]RWoM: Aether Ecology[/b] connects RimWorld agriculture and flora directly to the 4 Aether Flow impurities:
+[list]
+[*][b]Anima Fern[/b]: thrives in Anima Grace air, softly purifies nearby cells, and yields [b]Anima Fronds[/b] (enhanced reagent for [i]RWoM: Aether Medicine[/i] when installed).
+[*][b]Wildbloom[/b]: thrives in Wild Surge air, grows faster in unstable energy, and yields Raw Magicyte with a tiny spark risk.
+[*][b]Miasma Cap[/b]: necrotic cave mushroom that grows in Necrotic Miasma instead of sunlight and yields Necrotic Essence shards.
+[*][b]Void Tendril[/b]: grows in Void Haze or low-density pockets and condenses Void Essence dust.
+[*][b]Resonance Planter[/b]: a 1x1 stone-and-brass planter that gently draws local Aether into soil to accelerate nearby Aether crops.
+[/list]
+Languages: English, Russian.</description>
+</ModMetaData>
