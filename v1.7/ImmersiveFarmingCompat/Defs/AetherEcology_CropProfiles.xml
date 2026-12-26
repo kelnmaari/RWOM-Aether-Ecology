@@ -1,0 +1,218 @@
+<?xml version="1.0" encoding="utf-8"?>
+<Defs>
+  <!-- Anima Fern: lush moisture-loving fern (5.5d, fertility 0.7) -->
+  <Agriculture.CropProfileDef MayRequire="explo.agriculture">
+    <defName>Agriculture_Compat_TM_AE_AnimaFern</defName>
+    <optionalCrop>TM_AE_AnimaFern</optionalCrop>
+    <rules>
+      <li><group>1</group><action>Water</action><from>10</from><through>15</through><points>11</points><penalizeRepeat>true</penalizeRepeat></li>
+      <li><group>1</group><action>Water</action><from>16</from><through>40</through><points>22</points><penalizeRepeat>true</penalizeRepeat></li>
+      <li><group>1</group><action>Water</action><from>41</from><through>48</through><points>11</points><penalizeRepeat>true</penalizeRepeat></li>
+      <li><group>2</group><action>Fertilize</action><from>20</from><through>26</through><points>8</points><penalizeRepeat>true</penalizeRepeat></li>
+      <li><group>2</group><action>Fertilize</action><from>27</from><through>52</through><points>15</points><penalizeRepeat>true</penalizeRepeat></li>
+      <li><group>2</group><action>Fertilize</action><from>53</from><through>59</through><points>8</points><penalizeRepeat>true</penalizeRepeat></li>
+      <li><group>3</group><action>Thin</action><from>30</from><through>36</through><points>6</points><penalizeRepeat>true</penalizeRepeat></li>
+      <li><group>3</group><action>Thin</action><from>37</from><through>60</through><points>11</points><penalizeRepeat>true</penalizeRepeat></li>
+      <li><group>3</group><action>Thin</action><from>61</from><through>67</through><points>6</points><penalizeRepeat>true</penalizeRepeat></li>
+      <li><group>4</group><action>SoilCare</action><from>12</from><through>18</through><points>5</points></li>
+      <li><group>4</group><action>SoilCare</action><from>19</from><through>42</through><points>10</points></li>
+      <li><group>4</group><action>SoilCare</action><from>43</from><through>50</through><points>5</points></li>
+      <li><group>5</group><action>Drain</action><from>62</from><through>67</through><points>4</points><penalizeRepeat>true</penalizeRepeat></li>
+      <li><group>5</group><action>Drain</action><from>68</from><through>85</through><points>8</points><penalizeRepeat>true</penalizeRepeat></li>
+      <li><group>5</group><action>Drain</action><from>86</from><through>92</through><points>4</points><penalizeRepeat>true</penalizeRepeat></li>
+      <li><group>101</group><action>Drain</action><from>10</from><through>35</through><points>-5</points></li>
+    </rules>
+  </Agriculture.CropProfileDef>
+
+  <!-- Wildbloom: energetic surge blossom (6.5d, fertility 0.5) -->
+  <Agriculture.CropProfileDef MayRequire="explo.agriculture">
+    <defName>Agriculture_Compat_TM_AE_Wildbloom</defName>
+    <optionalCrop>TM_AE_Wildbloom</optionalCrop>
+    <rules>
+      <li><group>1</group><action>SoilCare</action><from>10</from><through>14</through><points>9</points></li>
+      <li><group>1</group><action>SoilCare</action><from>15</from><through>38</through><points>18</points></li>
+      <li><group>1</group><action>SoilCare</action><from>39</from><through>45</through><points>9</points></li>
+      <li><group>2</group><action>Water</action><from>18</from><through>24</through><points>8</points><penalizeRepeat>true</penalizeRepeat></li>
+      <li><group>2</group><action>Water</action><from>25</from><through>50</through><points>16</points><penalizeRepeat>true</penalizeRepeat></li>
+      <li><group>2</group><action>Water</action><from>51</from><through>58</through><points>8</points><penalizeRepeat>true</penalizeRepeat></li>
+      <li><group>3</group><action>Fertilize</action><from>28</from><through>34</through><points>7</points><penalizeRepeat>true</penalizeRepeat></li>
+      <li><group>3</group><action>Fertilize</action><from>35</from><through>58</through><points>14</points><penalizeRepeat>true</penalizeRepeat></li>
+      <li><group>3</group><action>Fertilize</action><from>59</from><through>65</through><points>7</points><penalizeRepeat>true</penalizeRepeat></li>
+      <li><group>4</group><action>Thin</action><from>42</from><through>48</through><points>5</points><penalizeRepeat>true</penalizeRepeat></li>
+      <li><group>4</group><action>Thin</action><from>49</from><through>70</through><points>10</points><penalizeRepeat>true</penalizeRepeat></li>
+      <li><group>4</group><action>Thin</action><from>71</from><through>76</through><points>5</points><penalizeRepeat>true</penalizeRepeat></li>
+      <li><group>5</group><action>Drain</action><from>58</from><through>63</through><points>4</points><penalizeRepeat>true</penalizeRepeat></li>
+      <li><group>5</group><action>Drain</action><from>64</from><through>82</through><points>8</points><penalizeRepeat>true</penalizeRepeat></li>
+      <li><group>5</group><action>Drain</action><from>83</from><through>88</through><points>4</points><penalizeRepeat>true</penalizeRepeat></li>
+      <li><group>101</group><action>Water</action><from>80</from><through>100</through><points>-5</points></li>
+    </rules>
+  </Agriculture.CropProfileDef>
+
+  <!-- Miasma Cap: necrotic darkness fungus (8.0d, fertility 0.4) -->
+  <Agriculture.CropProfileDef MayRequire="explo.agriculture">
+    <defName>Agriculture_Compat_TM_AE_MiasmaCap</defName>
+    <optionalCrop>TM_AE_MiasmaCap</optionalCrop>
+    <rules>
+      <li><group>1</group><action>Water</action><from>10</from><through>14</through><points>10</points><penalizeRepeat>true</penalizeRepeat></li>
+      <li><group>1</group><action>Water</action><from>15</from><through>36</through><points>20</points><penalizeRepeat>true</penalizeRepeat></li>
+      <li><group>1</group><action>Water</action><from>37</from><through>43</through><points>10</points><penalizeRepeat>true</penalizeRepeat></li>
+      <li><group>2</group><action>SoilCare</action><from>18</from><through>24</through><points>8</points></li>
+      <li><group>2</group><action>SoilCare</action><from>25</from><through>48</through><points>16</points></li>
+      <li><group>2</group><action>SoilCare</action><from>49</from><through>55</through><points>8</points></li>
+      <li><group>3</group><action>Drain</action><from>46</from><through>52</through><points>7</points><penalizeRepeat>true</penalizeRepeat></li>
+      <li><group>3</group><action>Drain</action><from>53</from><through>76</through><points>13</points><penalizeRepeat>true</penalizeRepeat></li>
+      <li><group>3</group><action>Drain</action><from>77</from><through>83</through><points>7</points><penalizeRepeat>true</penalizeRepeat></li>
+      <li><group>4</group><action>Fertilize</action><from>26</from><through>32</through><points>5</points><penalizeRepeat>true</penalizeRepeat></li>
+      <li><group>4</group><action>Fertilize</action><from>33</from><through>56</through><points>9</points><penalizeRepeat>true</penalizeRepeat></li>
+      <li><group>4</group><action>Fertilize</action><from>57</from><through>63</through><points>5</points><penalizeRepeat>true</penalizeRepeat></li>
+      <li><group>5</group><action>Thin</action><from>38</from><through>44</through><points>4</points><penalizeRepeat>true</penalizeRepeat></li>
+      <li><group>5</group><action>Thin</action><from>45</from><through>66</through><points>8</points><penalizeRepeat>true</penalizeRepeat></li>
+      <li><group>5</group><action>Thin</action><from>67</from><through>73</through><points>4</points><penalizeRepeat>true</penalizeRepeat></li>
+      <li><group>101</group><action>Water</action><from>78</from><through>100</through><points>-5</points></li>
+    </rules>
+  </Agriculture.CropProfileDef>
+
+  <!-- Void Tendril: hardy obsidian crystal shrub (9.0d, fertility 0.35) -->
+  <Agriculture.CropProfileDef MayRequire="explo.agriculture">
+    <defName>Agriculture_Compat_TM_AE_VoidTendril</defName>
+    <optionalCrop>TM_AE_VoidTendril</optionalCrop>
+    <rules>
+      <li><group>1</group><action>Drain</action><from>10</from><through>14</through><points>10</points><penalizeRepeat>true</penalizeRepeat></li>
+      <li><group>1</group><action>Drain</action><from>15</from><through>38</through><points>20</points><penalizeRepeat>true</penalizeRepeat></li>
+      <li><group>1</group><action>Drain</action><from>39</from><through>45</through><points>10</points><penalizeRepeat>true</penalizeRepeat></li>
+      <li><group>2</group><action>SoilCare</action><from>20</from><through>26</through><points>9</points></li>
+      <li><group>2</group><action>SoilCare</action><from>27</from><through>52</through><points>17</points></li>
+      <li><group>2</group><action>SoilCare</action><from>53</from><through>59</through><points>9</points></li>
+      <li><group>3</group><action>Thin</action><from>36</from><through>42</through><points>7</points><penalizeRepeat>true</penalizeRepeat></li>
+      <li><group>3</group><action>Thin</action><from>43</from><through>66</through><points>13</points><penalizeRepeat>true</penalizeRepeat></li>
+      <li><group>3</group><action>Thin</action><from>67</from><through>73</through><points>7</points><penalizeRepeat>true</penalizeRepeat></li>
+      <li><group>4</group><action>Water</action><from>46</from><through>52</through><points>5</points><penalizeRepeat>true</penalizeRepeat></li>
+      <li><group>4</group><action>Water</action><from>53</from><through>74</through><points>9</points><penalizeRepeat>true</penalizeRepeat></li>
+      <li><group>4</group><action>Water</action><from>75</from><through>80</through><points>5</points><penalizeRepeat>true</penalizeRepeat></li>
+      <li><group>5</group><action>Fertilize</action><from>24</from><through>30</through><points>4</points><penalizeRepeat>true</penalizeRepeat></li>
+      <li><group>5</group><action>Fertilize</action><from>31</from><through>54</through><points>7</points><penalizeRepeat>true</penalizeRepeat></li>
+      <li><group>5</group><action>Fertilize</action><from>55</from><through>60</through><points>4</points><penalizeRepeat>true</penalizeRepeat></li>
+      <li><group>101</group><action>Water</action><from>10</from><through>30</through><points>-5</points></li>
+    </rules>
+  </Agriculture.CropProfileDef>
+
+  <!-- Bitter Voidvine: dry medicinal void vine (5.0d, fertility 0.45) -->
+  <Agriculture.CropProfileDef MayRequire="explo.agriculture">
+    <defName>Agriculture_Compat_TM_AE_BitterVoidvine</defName>
+    <optionalCrop>TM_AE_BitterVoidvine</optionalCrop>
+    <rules>
+      <li><group>1</group><action>Drain</action><from>10</from><through>14</through><points>9</points><penalizeRepeat>true</penalizeRepeat></li>
+      <li><group>1</group><action>Drain</action><from>15</from><through>35</through><points>18</points><penalizeRepeat>true</penalizeRepeat></li>
+      <li><group>1</group><action>Drain</action><from>36</from><through>42</through><points>9</points><penalizeRepeat>true</penalizeRepeat></li>
+      <li><group>2</group><action>SoilCare</action><from>16</from><through>22</through><points>8</points></li>
+      <li><group>2</group><action>SoilCare</action><from>23</from><through>46</through><points>16</points></li>
+      <li><group>2</group><action>SoilCare</action><from>47</from><through>53</through><points>8</points></li>
+      <li><group>3</group><action>Water</action><from>28</from><through>34</through><points>6</points><penalizeRepeat>true</penalizeRepeat></li>
+      <li><group>3</group><action>Water</action><from>35</from><through>58</through><points>12</points><penalizeRepeat>true</penalizeRepeat></li>
+      <li><group>3</group><action>Water</action><from>59</from><through>64</through><points>6</points><penalizeRepeat>true</penalizeRepeat></li>
+      <li><group>4</group><action>Thin</action><from>38</from><through>44</through><points>6</points><penalizeRepeat>true</penalizeRepeat></li>
+      <li><group>4</group><action>Thin</action><from>45</from><through>68</through><points>11</points><penalizeRepeat>true</penalizeRepeat></li>
+      <li><group>4</group><action>Thin</action><from>69</from><through>75</through><points>6</points><penalizeRepeat>true</penalizeRepeat></li>
+      <li><group>5</group><action>Fertilize</action><from>50</from><through>55</through><points>4</points><penalizeRepeat>true</penalizeRepeat></li>
+      <li><group>5</group><action>Fertilize</action><from>56</from><through>78</through><points>8</points><penalizeRepeat>true</penalizeRepeat></li>
+      <li><group>5</group><action>Fertilize</action><from>79</from><through>84</through><points>4</points><penalizeRepeat>true</penalizeRepeat></li>
+      <li><group>101</group><action>Water</action><from>76</from><through>100</through><points>-5</points></li>
+    </rules>
+  </Agriculture.CropProfileDef>
+
+  <!-- Amber Hop: balanced climbing berry-hop vine (5.5d, fertility 0.75) -->
+  <Agriculture.CropProfileDef MayRequire="explo.agriculture">
+    <defName>Agriculture_Compat_TM_AE_AmberHop</defName>
+    <optionalCrop>TM_AE_AmberHop</optionalCrop>
+    <rules>
+      <li><group>1</group><action>Water</action><from>10</from><through>15</through><points>11</points><penalizeRepeat>true</penalizeRepeat></li>
+      <li><group>1</group><action>Water</action><from>16</from><through>46</through><points>21</points><penalizeRepeat>true</penalizeRepeat></li>
+      <li><group>1</group><action>Water</action><from>47</from><through>54</through><points>11</points><penalizeRepeat>true</penalizeRepeat></li>
+      <li><group>2</group><action>Fertilize</action><from>18</from><through>24</through><points>8</points><penalizeRepeat>true</penalizeRepeat></li>
+      <li><group>2</group><action>Fertilize</action><from>25</from><through>50</through><points>16</points><penalizeRepeat>true</penalizeRepeat></li>
+      <li><group>2</group><action>Fertilize</action><from>51</from><through>58</through><points>8</points><penalizeRepeat>true</penalizeRepeat></li>
+      <li><group>3</group><action>Thin</action><from>28</from><through>34</through><points>6</points><penalizeRepeat>true</penalizeRepeat></li>
+      <li><group>3</group><action>Thin</action><from>35</from><through>58</through><points>12</points><penalizeRepeat>true</penalizeRepeat></li>
+      <li><group>3</group><action>Thin</action><from>59</from><through>66</through><points>6</points><penalizeRepeat>true</penalizeRepeat></li>
+      <li><group>4</group><action>SoilCare</action><from>12</from><through>18</through><points>5</points></li>
+      <li><group>4</group><action>SoilCare</action><from>19</from><through>40</through><points>9</points></li>
+      <li><group>4</group><action>SoilCare</action><from>41</from><through>48</through><points>5</points></li>
+      <li><group>5</group><action>Drain</action><from>56</from><through>62</through><points>4</points><penalizeRepeat>true</penalizeRepeat></li>
+      <li><group>5</group><action>Drain</action><from>63</from><through>84</through><points>8</points><penalizeRepeat>true</penalizeRepeat></li>
+      <li><group>5</group><action>Drain</action><from>85</from><through>90</through><points>4</points><penalizeRepeat>true</penalizeRepeat></li>
+      <li><group>101</group><action>Thin</action><from>75</from><through>100</through><points>-4</points></li>
+    </rules>
+  </Agriculture.CropProfileDef>
+
+  <!-- Lightleaf: luminous medicinal bush (6.0d, fertility 0.7) -->
+  <Agriculture.CropProfileDef MayRequire="explo.agriculture">
+    <defName>Agriculture_Compat_TM_AE_Lightleaf</defName>
+    <optionalCrop>TM_AE_Lightleaf</optionalCrop>
+    <rules>
+      <li><group>1</group><action>Water</action><from>10</from><through>15</through><points>11</points><penalizeRepeat>true</penalizeRepeat></li>
+      <li><group>1</group><action>Water</action><from>16</from><through>42</through><points>21</points><penalizeRepeat>true</penalizeRepeat></li>
+      <li><group>1</group><action>Water</action><from>43</from><through>50</through><points>11</points><penalizeRepeat>true</penalizeRepeat></li>
+      <li><group>2</group><action>Fertilize</action><from>18</from><through>24</through><points>8</points><penalizeRepeat>true</penalizeRepeat></li>
+      <li><group>2</group><action>Fertilize</action><from>25</from><through>52</through><points>15</points><penalizeRepeat>true</penalizeRepeat></li>
+      <li><group>2</group><action>Fertilize</action><from>53</from><through>59</through><points>8</points><penalizeRepeat>true</penalizeRepeat></li>
+      <li><group>3</group><action>SoilCare</action><from>14</from><through>20</through><points>7</points></li>
+      <li><group>3</group><action>SoilCare</action><from>21</from><through>46</through><points>13</points></li>
+      <li><group>3</group><action>SoilCare</action><from>47</from><through>53</through><points>7</points></li>
+      <li><group>4</group><action>Thin</action><from>32</from><through>38</through><points>5</points><penalizeRepeat>true</penalizeRepeat></li>
+      <li><group>4</group><action>Thin</action><from>39</from><through>62</through><points>10</points><penalizeRepeat>true</penalizeRepeat></li>
+      <li><group>4</group><action>Thin</action><from>63</from><through>70</through><points>5</points><penalizeRepeat>true</penalizeRepeat></li>
+      <li><group>5</group><action>Drain</action><from>58</from><through>64</through><points>4</points><penalizeRepeat>true</penalizeRepeat></li>
+      <li><group>5</group><action>Drain</action><from>65</from><through>85</through><points>7</points><penalizeRepeat>true</penalizeRepeat></li>
+      <li><group>5</group><action>Drain</action><from>86</from><through>92</through><points>4</points><penalizeRepeat>true</penalizeRepeat></li>
+      <li><group>101</group><action>Drain</action><from>10</from><through>32</through><points>-5</points></li>
+    </rules>
+  </Agriculture.CropProfileDef>
+
+  <!-- Quicksilver Moss: damp dense-Aether moss (6.0d, fertility 0.4) -->
+  <Agriculture.CropProfileDef MayRequire="explo.agriculture">
+    <defName>Agriculture_Compat_TM_AE_QuicksilverMoss</defName>
+    <optionalCrop>TM_AE_QuicksilverMoss</optionalCrop>
+    <rules>
+      <li><group>1</group><action>Water</action><from>10</from><through>14</through><points>11</points><penalizeRepeat>true</penalizeRepeat></li>
+      <li><group>1</group><action>Water</action><from>15</from><through>44</through><points>22</points><penalizeRepeat>true</penalizeRepeat></li>
+      <li><group>1</group><action>Water</action><from>45</from><through>52</through><points>11</points><penalizeRepeat>true</penalizeRepeat></li>
+      <li><group>2</group><action>SoilCare</action><from>16</from><through>22</through><points>8</points></li>
+      <li><group>2</group><action>SoilCare</action><from>23</from><through>48</through><points>15</points></li>
+      <li><group>2</group><action>SoilCare</action><from>49</from><through>55</through><points>8</points></li>
+      <li><group>3</group><action>Drain</action><from>54</from><through>60</through><points>6</points><penalizeRepeat>true</penalizeRepeat></li>
+      <li><group>3</group><action>Drain</action><from>61</from><through>82</through><points>12</points><penalizeRepeat>true</penalizeRepeat></li>
+      <li><group>3</group><action>Drain</action><from>83</from><through>90</through><points>6</points><penalizeRepeat>true</penalizeRepeat></li>
+      <li><group>4</group><action>Fertilize</action><from>24</from><through>30</through><points>5</points><penalizeRepeat>true</penalizeRepeat></li>
+      <li><group>4</group><action>Fertilize</action><from>31</from><through>54</through><points>9</points><penalizeRepeat>true</penalizeRepeat></li>
+      <li><group>4</group><action>Fertilize</action><from>55</from><through>62</through><points>5</points><penalizeRepeat>true</penalizeRepeat></li>
+      <li><group>5</group><action>Thin</action><from>34</from><through>40</through><points>4</points><penalizeRepeat>true</penalizeRepeat></li>
+      <li><group>5</group><action>Thin</action><from>41</from><through>64</through><points>8</points><penalizeRepeat>true</penalizeRepeat></li>
+      <li><group>5</group><action>Thin</action><from>65</from><through>72</through><points>4</points><penalizeRepeat>true</penalizeRepeat></li>
+      <li><group>101</group><action>Drain</action><from>10</from><through>38</through><points>-5</points></li>
+    </rules>
+  </Agriculture.CropProfileDef>
+
+  <!-- Weeping Resin Flower: slow bronze-barked resin plant (7.0d, fertility 0.55) -->
+  <Agriculture.CropProfileDef MayRequire="explo.agriculture">
+    <defName>Agriculture_Compat_TM_AE_WeepingResin</defName>
+    <optionalCrop>TM_AE_WeepingResin</optionalCrop>
+    <rules>
+      <li><group>1</group><action>SoilCare</action><from>10</from><through>15</through><points>9</points></li>
+      <li><group>1</group><action>SoilCare</action><from>16</from><through>42</through><points>18</points></li>
+      <li><group>1</group><action>SoilCare</action><from>43</from><through>50</through><points>9</points></li>
+      <li><group>2</group><action>Fertilize</action><from>20</from><through>26</through><points>8</points><penalizeRepeat>true</penalizeRepeat></li>
+      <li><group>2</group><action>Fertilize</action><from>27</from><through>54</through><points>16</points><penalizeRepeat>true</penalizeRepeat></li>
+      <li><group>2</group><action>Fertilize</action><from>55</from><through>62</through><points>8</points><penalizeRepeat>true</penalizeRepeat></li>
+      <li><group>3</group><action>Water</action><from>26</from><through>32</through><points>7</points><penalizeRepeat>true</penalizeRepeat></li>
+      <li><group>3</group><action>Water</action><from>33</from><through>58</through><points>14</points><penalizeRepeat>true</penalizeRepeat></li>
+      <li><group>3</group><action>Water</action><from>59</from><through>65</through><points>7</points><penalizeRepeat>true</penalizeRepeat></li>
+      <li><group>4</group><action>Drain</action><from>50</from><through>56</through><points>5</points><penalizeRepeat>true</penalizeRepeat></li>
+      <li><group>4</group><action>Drain</action><from>57</from><through>78</through><points>10</points><penalizeRepeat>true</penalizeRepeat></li>
+      <li><group>4</group><action>Drain</action><from>79</from><through>86</through><points>5</points><penalizeRepeat>true</penalizeRepeat></li>
+      <li><group>5</group><action>Thin</action><from>40</from><through>46</through><points>4</points><penalizeRepeat>true</penalizeRepeat></li>
+      <li><group>5</group><action>Thin</action><from>47</from><through>68</through><points>8</points><penalizeRepeat>true</penalizeRepeat></li>
+      <li><group>5</group><action>Thin</action><from>69</from><through>76</through><points>4</points><penalizeRepeat>true</penalizeRepeat></li>
+      <li><group>101</group><action>Fertilize</action><from>78</from><through>100</through><points>-5</points></li>
+    </rules>
+  </Agriculture.CropProfileDef>
+</Defs>
