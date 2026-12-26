@@ -12,4 +12,24 @@
   <TM_AE_VoidTendril.description>Hiçlik Sisi veya antibüyü vakumunda yetişen kristalimsi çalı (+%75). Hiçlik Mana Kristali verir.</TM_AE_VoidTendril.description>
   <TM_AE_ResonancePlanter.label>rezonans saksısı</TM_AE_ResonancePlanter.label>
   <TM_AE_ResonancePlanter.description>2 kare yarıçapında Eter bitki örtüsünün büyümesini +%25 hızlandıran pirinç rünlü taş saksı.</TM_AE_ResonancePlanter.description>
+  <TM_AE_VoidPod.label>acı boşluk kabukları</TM_AE_VoidPod.label>
+  <TM_AE_VoidPod.description>Boşluk sisinde veya zayıf eterde yetişen koyu mor kabuklar. Aether Medicine'de eter parazitlerine, acı iksire ve boşluk cinine karşı kullanılır.</TM_AE_VoidPod.description>
+  <TM_AE_AmberBerry.label>kehribar böğürtlenleri</TM_AE_AmberBerry.label>
+  <TM_AE_AmberBerry.description>Kehribar şerbetçiotundan toplanan sıcak altın salkımlar. Düzensiz enerjiyi sakinleştirir; vahşi eter enfeksiyonu, bira ve eter şarabında kullanılır.</TM_AE_AmberBerry.description>
+  <TM_AE_LightleafBud.label>ışıkyaprak tomurcukları</TM_AE_LightleafBud.label>
+  <TM_AE_LightleafBud.description>Anima lütfu bakımından zengin parlak zümrüt tomurcuklar. Nekrotik çürüklüğe, Anima çayına ve eter brendisine karşı kullanılır.</TM_AE_LightleafBud.description>
+  <TM_AE_QuicksilverDew.label>cıva çiyi</TM_AE_QuicksilverDew.label>
+  <TM_AE_QuicksilverDew.description>Yoğun eterdeki cıva yosunundan toplanan gümüş-mavi damlalar. Boşluk hastalığını iyileştirmede kullanılır.</TM_AE_QuicksilverDew.description>
+  <TM_AE_SolventResin.label>çözücü reçine</TM_AE_SolventResin.label>
+  <TM_AE_SolventResin.description>Arkaik kristalloz birikintilerini çözen yarı saydam altın-turkuaz kristal özsuyu.</TM_AE_SolventResin.description>
+  <TM_AE_BitterVoidvine.label>acı boşluk asması</TM_AE_BitterVoidvine.label>
+  <TM_AE_BitterVoidvine.description>Boşluk sisinde veya düşük eterde gelişen dayanıklı mor asma (+%65 büyüme). Acı boşluk kabuğu verir.</TM_AE_BitterVoidvine.description>
+  <TM_AE_AmberHop.label>kehribar şerbetçiotu</TM_AE_AmberHop.label>
+  <TM_AE_AmberHop.description>Dengeli eteri (%40-140, +%60 büyüme) seven altın tırmanıcı bitki. Kehribar böğürtleni verir.</TM_AE_AmberHop.description>
+  <TM_AE_Lightleaf.label>ışıkyaprak</TM_AE_Lightleaf.label>
+  <TM_AE_Lightleaf.description>Anima lütfunda gelişen (+%65 büyüme) ve nekrotik miyazmayı arındıran şifalı çalı. Işıkyaprak tomurcuğu verir.</TM_AE_Lightleaf.description>
+  <TM_AE_QuicksilverMoss.label>cıva yosunu</TM_AE_QuicksilverMoss.label>
+  <TM_AE_QuicksilverMoss.description>Yoğun eterde (%115+, +%70 büyüme) gelişen gümüş-mavi yosun. Cıva çiyi verir.</TM_AE_QuicksilverMoss.description>
+  <TM_AE_WeepingResin.label>ağlayan reçine çiçeği</TM_AE_WeepingResin.label>
+  <TM_AE_WeepingResin.description>Mana kanallarındaki kristalleri çözen altın-turkuaz çözücü reçine salgılayan yavaş büyüyen çiçek.</TM_AE_WeepingResin.description>
 </LanguageData>

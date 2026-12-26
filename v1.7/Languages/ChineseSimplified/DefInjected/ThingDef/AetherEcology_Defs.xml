@@ -12,4 +12,24 @@
   <TM_AE_VoidTendril.description>在虚空迷雾或反魔力真空中生长的晶质灌木（+75%）。可收获虚空魔力水晶。</TM_AE_VoidTendril.description>
   <TM_AE_ResonancePlanter.label>共鸣花盆</TM_AE_ResonancePlanter.label>
   <TM_AE_ResonancePlanter.description>刻有黄铜符文的石制花盆，使半径 2 格内的以太植物生长速度提升 +25%。</TM_AE_ResonancePlanter.description>
+  <TM_AE_VoidPod.label>苦涩虚空荚</TM_AE_VoidPod.label>
+  <TM_AE_VoidPod.description>生长于虚空雾气或稀薄以太中的深紫色豆荚。味苦具净化力；用于在 Aether Medicine 中驱除以太寄生虫，也可酿造虚空苦酒与虚空金酒。</TM_AE_VoidPod.description>
+  <TM_AE_AmberBerry.label>琥珀浆果</TM_AE_AmberBerry.label>
+  <TM_AE_AmberBerry.description>从琥珀酒花上收获的暖金色浆果簇。可平复紊乱能量；用于治疗狂野以太感染，也可酿造以太麦酒和葡萄酒。</TM_AE_AmberBerry.description>
+  <TM_AE_LightleafBud.label>光叶花苞</TM_AE_LightleafBud.label>
+  <TM_AE_LightleafBud.description>富含温和阿尼玛生机的翠青色发光花苞。用于冲泡对抗坏死枯萎症的光叶浸剂、阿尼玛茶与以太白兰地。</TM_AE_LightleafBud.description>
+  <TM_AE_QuicksilverDew.label>水银露</TM_AE_QuicksilverDew.label>
+  <TM_AE_QuicksilverDew.description>在高浓度以太中的水银苔藓上凝结的银蓝色露珠。用于在 Aether Medicine 中治愈虚空病。</TM_AE_QuicksilverDew.description>
+  <TM_AE_SolventResin.label>溶剂树脂</TM_AE_SolventResin.label>
+  <TM_AE_SolventResin.description>从泣脂花渗出的半透明金青色结晶树液。用于溶解奥术结晶症的晶体沉积。</TM_AE_SolventResin.description>
+  <TM_AE_BitterVoidvine.label>苦涩虚空藤</TM_AE_BitterVoidvine.label>
+  <TM_AE_BitterVoidvine.description>适应虚空雾气或稀薄以太的坚韧黑紫藤蔓（生长 +65%）。收获苦涩虚空荚。</TM_AE_BitterVoidvine.description>
+  <TM_AE_AmberHop.label>琥珀酒花</TM_AE_AmberHop.label>
+  <TM_AE_AmberHop.description>偏好温和均衡以太（40-140%，生长 +60%）的金色攀援酒花。收获琥珀浆果。</TM_AE_AmberHop.description>
+  <TM_AE_Lightleaf.label>光叶草</TM_AE_Lightleaf.label>
+  <TM_AE_Lightleaf.description>在阿尼玛恩泽中繁茂（生长 +65%）并温和净化周围坏死瘴气的发光草本灌木。收获光叶花苞。</TM_AE_Lightleaf.description>
+  <TM_AE_QuicksilverMoss.label>水银苔</TM_AE_QuicksilverMoss.label>
+  <TM_AE_QuicksilverMoss.description>在高浓度以太（115%+，生长 +70%）中生长的银蓝色发光苔藓。收获水银露。</TM_AE_QuicksilverMoss.description>
+  <TM_AE_WeepingResin.label>泣脂花</TM_AE_WeepingResin.label>
+  <TM_AE_WeepingResin.description>缓慢生长的铜茎奇花，分泌可溶解魔力经络晶体的金青色溶剂树脂。</TM_AE_WeepingResin.description>
 </LanguageData>

@@ -6,7 +6,7 @@
   <supportedVersions>
     <li>1.7</li>
   </supportedVersions>
-  <modVersion>1.7.2.0</modVersion>
+  <modVersion>1.7.2.1</modVersion>
   <modDependencies>
     <li>
       <packageId>brrainz.harmony</packageId>
@@ -24,13 +24,14 @@
     <li>huginn.rwom.core</li>
     <li>Torann.ARimworldOfMagic</li>
   </loadAfter>
-  <description>[b]RWoM: Aether Ecology[/b] connects RimWorld agriculture and flora directly to the 4 Aether Flow impurities:
+  <description>[b]RWoM: Aether Ecology[/b] connects RimWorld agriculture and flora directly to Aether Flow density and all 4 impurities:
 [list]
-[*][b]Anima Fern[/b]: thrives in Anima Grace air, softly purifies nearby cells, and yields [b]Anima Fronds[/b] (enhanced reagent for [i]RWoM: Aether Medicine[/i] when installed).
-[*][b]Wildbloom[/b]: thrives in Wild Surge air, grows faster in unstable energy, and yields Raw Magicyte with a tiny spark risk.
-[*][b]Miasma Cap[/b]: necrotic cave mushroom that grows in Necrotic Miasma instead of sunlight and yields Necrotic Essence shards.
-[*][b]Void Tendril[/b]: grows in Void Haze or low-density pockets and condenses Void Essence dust.
-[*][b]Resonance Planter[/b]: a 1x1 stone-and-brass planter that gently draws local Aether into soil to accelerate nearby Aether crops.
+[*][b]Anima Fern[/b]: thrives in Anima Grace air, softly purifies nearby Necrotic Miasma, and yields [b]Anima Fronds[/b].
+[*][b]Wildbloom[/b]: thrives in Wild Surge air and yields Raw Magicyte with a tiny spark risk.
+[*][b]Miasma Cap[/b]: necrotic cave mushroom feeding on Necrotic Miasma instead of sunlight; yields Necrotic Mana Crystal shards.
+[*][b]Void Tendril[/b]: thrives in Void Haze or low-density pockets and yields Void Mana Crystal shards.
+[*][b]5 Medicinal Aether Crops[/b]: [i]Bitter Voidvine[/i] (Bitter Void Pods), [i]Amber Hop[/i] (Amber Berries), [i]Lightleaf[/i] (Lightleaf Buds), [i]Quicksilver Moss[/i] (Quicksilver Dew), and [i]Weeping Resin Flower[/i] (Solvent Resin). Replaces Luciferium and vanilla herbs in [b]RWoM: Aether Medicine[/b] potions, relaxants, and [i]Vanilla Brewing Expanded[/i] drinks when installed together.
+[*][b]Resonance Planter[/b]: a 1x1 stone-and-brass planter that draws local Aether into soil to accelerate nearby Aether crops (+25% growth).
 [/list]
-Languages: English, Russian.</description>
+Languages: Chinese (Simplified), English, Japanese, Portuguese, Portuguese (Brazilian), Russian, Spanish, Turkish, Ukrainian.</description>
 </ModMetaData>

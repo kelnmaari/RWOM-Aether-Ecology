@@ -12,4 +12,24 @@
   <TM_AE_VoidTendril.description>Um arbusto cristalino que prospera na Névoa do Vazio ou em vácuo antimágico (+75%). Produz um Cristal de Mana do Vazio.</TM_AE_VoidTendril.description>
   <TM_AE_ResonancePlanter.label>vaso ressonador</TM_AE_ResonancePlanter.label>
   <TM_AE_ResonancePlanter.description>Um vaso de pedra com runas de latão que acelera o crescimento da flora etérea em +25% em um raio de 2 células.</TM_AE_ResonancePlanter.description>
+  <TM_AE_VoidPod.label>vagens amargas do vazio</TM_AE_VoidPod.label>
+  <TM_AE_VoidPod.description>Vagens roxas escuras que crescem na névoa do vazio ou éter fraco. Usadas em Aether Medicine contra parasitas de éter, bitter e gim do vazio.</TM_AE_VoidPod.description>
+  <TM_AE_AmberBerry.label>bagas de âmbar</TM_AE_AmberBerry.label>
+  <TM_AE_AmberBerry.description>Cachos dourados quentes colhidos do lúpulo de âmbar. Acalmam energia instável; usadas contra infecção de éter selvagem, cerveja e vinho de éter.</TM_AE_AmberBerry.description>
+  <TM_AE_LightleafBud.label>brotos de folha-luz</TM_AE_LightleafBud.label>
+  <TM_AE_LightleafBud.description>Brotos verde-esmeralda luminosos ricos em graça de Anima. Usados contra praga necrótica, no chá de Anima e no conhaque de éter.</TM_AE_LightleafBud.description>
+  <TM_AE_QuicksilverDew.label>orvalho de mercúrio</TM_AE_QuicksilverDew.label>
+  <TM_AE_QuicksilverDew.description>Gotas azul-prateadas coletadas do musgo de mercúrio em éter denso. Usadas para curar a doença do vazio.</TM_AE_QuicksilverDew.description>
+  <TM_AE_SolventResin.label>resina solvente</TM_AE_SolventResin.label>
+  <TM_AE_SolventResin.description>Seiva cristalina dourado-azulada que dissolve depósitos de cristalose arcana.</TM_AE_SolventResin.description>
+  <TM_AE_BitterVoidvine.label>videira amarga do vazio</TM_AE_BitterVoidvine.label>
+  <TM_AE_BitterVoidvine.description>Videira violeta resistente que prospera na névoa do vazio (+65% crescimento). Produz vagens amargas do vazio.</TM_AE_BitterVoidvine.description>
+  <TM_AE_AmberHop.label>lúpulo de âmbar</TM_AE_AmberHop.label>
+  <TM_AE_AmberHop.description>Trepadeira dourada que prefere éter equilibrado (40-140%, +60% crescimento). Produz bagas de âmbar.</TM_AE_AmberHop.description>
+  <TM_AE_Lightleaf.label>folha-luz</TM_AE_Lightleaf.label>
+  <TM_AE_Lightleaf.description>Arbusto medicinal luminoso que prospera na graça de Anima (+65% crescimento) e purifica miasma necrótico.</TM_AE_Lightleaf.description>
+  <TM_AE_QuicksilverMoss.label>musgo de mercúrio</TM_AE_QuicksilverMoss.label>
+  <TM_AE_QuicksilverMoss.description>Musgo azul-prateado que prospera em éter denso (115%+, +70% crescimento). Produz orvalho de mercúrio.</TM_AE_QuicksilverMoss.description>
+  <TM_AE_WeepingResin.label>flor de resina chorosa</TM_AE_WeepingResin.label>
+  <TM_AE_WeepingResin.description>Flor de crescimento lento que exsuda resina solvente capaz de dissolver cristais nos canais de mana.</TM_AE_WeepingResin.description>
 </LanguageData>

@@ -10,6 +10,8 @@ namespace TorannMagic.AetherEcology
     {
         public int preferredImpuritySlot = -1; // 0=Necrotic, 1=Wild, 2=Anima, 3=Void
         public float minPreferredStrength = 0.05f;
+        public float minPreferredDensity = -1f;
+        public float maxPreferredDensity = -1f;
         public float affinityGrowthMult = 1.65f;
         public float baseGrowthMult = 0.85f;
         public bool purifiesNecrotic;
@@ -31,9 +33,19 @@ namespace TorannMagic.AetherEcology
 
             int idx = solver.CellToIndex(Position.x, Position.z);
             LocalAetherCellSample s = flow.SampleCell(Position);
-            float imp = GetImpurity(s, FloraExt.preferredImpuritySlot);
-            bool inAffinity = imp >= FloraExt.minPreferredStrength
-                || (FloraExt.preferredImpuritySlot == TMAetherImpurityRegistry.SlotVoidHaze && s.Density < 0.35f);
+            bool inAffinity = false;
+            if (FloraExt.preferredImpuritySlot >= 0)
+            {
+                float imp = GetImpurity(s, FloraExt.preferredImpuritySlot);
+                inAffinity = imp >= FloraExt.minPreferredStrength
+                    || (FloraExt.preferredImpuritySlot == TMAetherImpurityRegistry.SlotVoidHaze && s.Density < 0.35f);
+            }
+            if (!inAffinity && (FloraExt.minPreferredDensity >= 0f || FloraExt.maxPreferredDensity >= 0f))
+            {
+                bool minOk = FloraExt.minPreferredDensity < 0f || s.Density >= FloraExt.minPreferredDensity;
+                bool maxOk = FloraExt.maxPreferredDensity < 0f || s.Density <= FloraExt.maxPreferredDensity;
+                inAffinity = minOk && maxOk;
+            }
 
             float mult = inAffinity ? FloraExt.affinityGrowthMult : FloraExt.baseGrowthMult;
             // Resonance Planter nearby boosts growth gently without breaking balance

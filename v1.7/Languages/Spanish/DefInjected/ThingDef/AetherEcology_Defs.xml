@@ -12,4 +12,24 @@
   <TM_AE_VoidTendril.description>Un arbusto cristalino que prospera en Bruma del vacío o en vacío antimágico (+75%). Produce un cristal de maná del vacío.</TM_AE_VoidTendril.description>
   <TM_AE_ResonancePlanter.label>macetero resonante</TM_AE_ResonancePlanter.label>
   <TM_AE_ResonancePlanter.description>Macetero de piedra grabado con runas de latón que acelera el crecimiento de la flora etérea en un +25% en un radio de 2 casillas.</TM_AE_ResonancePlanter.description>
+  <TM_AE_VoidPod.label>vainas amargas del vacío</TM_AE_VoidPod.label>
+  <TM_AE_VoidPod.description>Vainas violeta oscuro que crecen en bruma del vacío o éter débil. Se usan en Aether Medicine contra parásitos de éter, amargos y ginebra del vacío.</TM_AE_VoidPod.description>
+  <TM_AE_AmberBerry.label>bayas de ámbar</TM_AE_AmberBerry.label>
+  <TM_AE_AmberBerry.description>Racimos dorados cálidos del lúpulo de ámbar. Calman energía inestable; se usan contra infección de éter salvaje, cerveza y vino de éter.</TM_AE_AmberBerry.description>
+  <TM_AE_LightleafBud.label>brotes de hojaluz</TM_AE_LightleafBud.label>
+  <TM_AE_LightleafBud.description>Brotes esmeralda luminosos ricos en gracia de Anima. Se usan contra plaga necrótica, té de Anima y brandy de éter.</TM_AE_LightleafBud.description>
+  <TM_AE_QuicksilverDew.label>rocío de azogue</TM_AE_QuicksilverDew.label>
+  <TM_AE_QuicksilverDew.description>Gotas azul plateado recogidas del musgo de azogue en éter denso. Se usan para curar la enfermedad del vacío.</TM_AE_QuicksilverDew.description>
+  <TM_AE_SolventResin.label>resina disolvente</TM_AE_SolventResin.label>
+  <TM_AE_SolventResin.description>Savia cristalina dorado-turquesa que disuelve los depósitos de cristalosis arcana.</TM_AE_SolventResin.description>
+  <TM_AE_BitterVoidvine.label>vid amarga del vacío</TM_AE_BitterVoidvine.label>
+  <TM_AE_BitterVoidvine.description>Vid violeta resistente que prospera en bruma del vacío (+65% crecimiento). Produce vainas amargas del vacío.</TM_AE_BitterVoidvine.description>
+  <TM_AE_AmberHop.label>lúpulo de ámbar</TM_AE_AmberHop.label>
+  <TM_AE_AmberHop.description>Trepadora dorada que prefiere éter equilibrado (40-140%, +60% crecimiento). Produce bayas de ámbar.</TM_AE_AmberHop.description>
+  <TM_AE_Lightleaf.label>hojaluz</TM_AE_Lightleaf.label>
+  <TM_AE_Lightleaf.description>Arbusto medicinal luminoso que prospera en gracia de Anima (+65% crecimiento) y purifica el miasma necrótico.</TM_AE_Lightleaf.description>
+  <TM_AE_QuicksilverMoss.label>musgo de azogue</TM_AE_QuicksilverMoss.label>
+  <TM_AE_QuicksilverMoss.description>Musgo azul plateado que prospera en éter denso (115%+, +70% crecimiento). Produce rocío de azogue.</TM_AE_QuicksilverMoss.description>
+  <TM_AE_WeepingResin.label>flor de resina llorona</TM_AE_WeepingResin.label>
+  <TM_AE_WeepingResin.description>Flor de crecimiento lento que exuda resina disolvente capaz de disolver cristales en los canales de maná.</TM_AE_WeepingResin.description>
 </LanguageData>

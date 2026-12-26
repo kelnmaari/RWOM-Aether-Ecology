@@ -12,4 +12,24 @@
   <TM_AE_VoidTendril.description>Кристалічний чагарник, що росте в серпанку Порожнечі або антимагічному вакуумі (+75%). Дає кристал мани Порожнечі.</TM_AE_VoidTendril.description>
   <TM_AE_ResonancePlanter.label>діжка-резонатор</TM_AE_ResonancePlanter.label>
   <TM_AE_ResonancePlanter.description>Кам’яна діжка з латунними рунами, що прискорює ріст ефірної флори на +25% у радіусі 2 клітинок.</TM_AE_ResonancePlanter.description>
+  <TM_AE_VoidPod.label>гіркі стручки порожнечі</TM_AE_VoidPod.label>
+  <TM_AE_VoidPod.description>Темно-фіолетові стручки, що ростуть у серпанку Порожнечі або слабкому ефірі. Використовуються в Aether Medicine проти ефірних паразитів, для гіркої настоянки та порожнечного джину.</TM_AE_VoidPod.description>
+  <TM_AE_AmberBerry.label>бурштинові ягоди</TM_AE_AmberBerry.label>
+  <TM_AE_AmberBerry.description>Теплі золотисто-бурштинові грона бурштинового хмелю. Заспокоюють нестабільну енергію; використовуються проти ефірного зараження, для ефірного елю та вина.</TM_AE_AmberBerry.description>
+  <TM_AE_LightleafBud.label>пуп'янки світлолиста</TM_AE_LightleafBud.label>
+  <TM_AE_LightleafBud.description>Сяйливі смарагдово-бірюзові пуп'янки з м'якою благодаттю Аніми. Використовуються для настою світлолиста проти некротичної хвороби, чаю Аніми та ефірного бренді.</TM_AE_LightleafBud.description>
+  <TM_AE_QuicksilverDew.label>роса живого срібла</TM_AE_QuicksilverDew.label>
+  <TM_AE_QuicksilverDew.description>Сріблясто-блакитні краплі зі ртутного моху в щільному ефірі. Використовуються в Aether Medicine для лікування порожнечної хвороби.</TM_AE_QuicksilverDew.description>
+  <TM_AE_SolventResin.label>розчинна смола</TM_AE_SolventResin.label>
+  <TM_AE_SolventResin.description>Напівпрозора золотисто-бірюзова кристалічна смола плакучого смолоцвіту. Використовується для розчинення відкладень арканного кристалозу.</TM_AE_SolventResin.description>
+  <TM_AE_BitterVoidvine.label>гірка порожнечна лоза</TM_AE_BitterVoidvine.label>
+  <TM_AE_BitterVoidvine.description>Витривала обсидіаново-фіолетова лоза, що росте в серпанку Порожнечі (+65% ріст). Дає гіркі стручки порожнечі.</TM_AE_BitterVoidvine.description>
+  <TM_AE_AmberHop.label>бурштиновий хміль</TM_AE_AmberHop.label>
+  <TM_AE_AmberHop.description>В'юнкий золотий хміль, що полюбляє спокійний ефір (40-140%, +60% ріст). Дає бурштинові ягоди для стабілізатора, елю та вина.</TM_AE_AmberHop.description>
+  <TM_AE_Lightleaf.label>світлолист</TM_AE_Lightleaf.label>
+  <TM_AE_Lightleaf.description>Сяйливий м'ятно-смарагдовий лікарський кущ, що росте в благодаті Аніми (+65% ріст) і очищує некротичну міазму. Дає пуп'янки світлолиста.</TM_AE_Lightleaf.description>
+  <TM_AE_QuicksilverMoss.label>ртутний мох</TM_AE_QuicksilverMoss.label>
+  <TM_AE_QuicksilverMoss.description>Мерехтливий сріблясто-блакитний мох для щільного ефіру (115%+, +70% ріст). Дає росу живого срібла від порожнечної хвороби.</TM_AE_QuicksilverMoss.description>
+  <TM_AE_WeepingResin.label>плакучий смолоцвіт</TM_AE_WeepingResin.label>
+  <TM_AE_WeepingResin.description>Повільно росла квітка з бронзовим стеблом, що виділяє золотисто-бірюзову смолу для розчинення кристалів у каналах мани.</TM_AE_WeepingResin.description>
 </LanguageData>

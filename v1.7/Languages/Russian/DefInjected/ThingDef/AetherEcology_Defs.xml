@@ -12,4 +12,24 @@
   <TM_AE_VoidTendril.description>Кристаллический кустарник, растущий в дымке Бездны или антимагическом вакууме (+75%). Даёт пустотный кристалл маны.</TM_AE_VoidTendril.description>
   <TM_AE_ResonancePlanter.label>кадка-резонатор</TM_AE_ResonancePlanter.label>
   <TM_AE_ResonancePlanter.description>Каменная кадка с латунными рунами, ускоряющая рост эфирной флоры на +25% в радиусе 2 клеток.</TM_AE_ResonancePlanter.description>
+  <TM_AE_VoidPod.label>горькие стручки пустоты</TM_AE_VoidPod.label>
+  <TM_AE_VoidPod.description>Тёмно-фиолетовые стручки, растущие в дымке Бездны или слабом эфире. Горькие и очищающие; используются в Aether Medicine против эфирных паразитов, а также для горькой настойки и пустотного джина.</TM_AE_VoidPod.description>
+  <TM_AE_AmberBerry.label>янтарные ягоды</TM_AE_AmberBerry.label>
+  <TM_AE_AmberBerry.description>Тёплые золотисто-янтарные гроздья янтарного хмеля. Успокаивают нестабильную энергию; используются против эфирного заражения, а также для эфирного эля и вина.</TM_AE_AmberBerry.description>
+  <TM_AE_LightleafBud.label>бутоны светлолиста</TM_AE_LightleafBud.label>
+  <TM_AE_LightleafBud.description>Светящиеся изумрудно-бирюзовые бутоны с мягкой благодатью Анимы. Используются для настоя светлолиста против некротической хвори, чая Анимы и эфирного бренди.</TM_AE_LightleafBud.description>
+  <TM_AE_QuicksilverDew.label>роса живого серебра</TM_AE_QuicksilverDew.label>
+  <TM_AE_QuicksilverDew.description>Серебристо-голубые капли, собранные с ртутного мха в плотном эфире. Используются в Aether Medicine для лечения пустотной болезни.</TM_AE_QuicksilverDew.description>
+  <TM_AE_SolventResin.label>растворяющая смола</TM_AE_SolventResin.label>
+  <TM_AE_SolventResin.description>Полупрозрачная золотисто-бирюзовая кристаллическая смола плачущего смолоцвета. Используется для растворения отложений арканного кристаллоза.</TM_AE_SolventResin.description>
+  <TM_AE_BitterVoidvine.label>горькая пустотная лоза</TM_AE_BitterVoidvine.label>
+  <TM_AE_BitterVoidvine.description>Выносливая обсидианово-фиолетовая лоза, растущая в дымке Бездны или слабом эфире (+65% рост). Даёт горькие стручки пустоты.</TM_AE_BitterVoidvine.description>
+  <TM_AE_AmberHop.label>янтарный хмель</TM_AE_AmberHop.label>
+  <TM_AE_AmberHop.description>Вьющийся золотой хмель, предпочитающий ровный, спокойный эфир (40-140%, +60% рост). Даёт янтарные ягоды для стабилизатора, эля и вина.</TM_AE_AmberHop.description>
+  <TM_AE_Lightleaf.label>светлолист</TM_AE_Lightleaf.label>
+  <TM_AE_Lightleaf.description>Светящийся мятно-изумрудный лекарственный куст, процветающий в благодати Анимы (+65% рост) и очищающий некротическую миазму. Даёт бутоны светлолиста.</TM_AE_Lightleaf.description>
+  <TM_AE_QuicksilverMoss.label>ртутный мох</TM_AE_QuicksilverMoss.label>
+  <TM_AE_QuicksilverMoss.description>Мерцающий серебристо-голубой мох, любящий плотный эфир (115%+, +70% рост). Даёт росу живого серебра от пустотной болезни.</TM_AE_QuicksilverMoss.description>
+  <TM_AE_WeepingResin.label>плачущий смолоцвет</TM_AE_WeepingResin.label>
+  <TM_AE_WeepingResin.description>Медленно растущий цветок с бронзовым стеблем, выделяющий золотисто-бирюзовую смолу, растворяющую кристаллы в каналах маны.</TM_AE_WeepingResin.description>
 </LanguageData>

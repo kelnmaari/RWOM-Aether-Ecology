@@ -170,4 +170,221 @@
     <designationCategory>TM_RWoM</designationCategory>
     <specialDisplayRadius>2.8</specialDisplayRadius>
   </ThingDef>
+
+  <!-- ===== Medicinal flora reagents (used by RWoM: Aether Medicine when Ecology is active) ===== -->
+  <ThingDef ParentName="ResourceBase">
+    <defName>TM_AE_VoidPod</defName>
+    <label>bitter void pods</label>
+    <description>Dark violet seed pods grown in Void Haze or thin Aether. Bitter and purgative; used in Aether Medicine to expel Aether Parasites and brew void bitters or void gin.</description>
+    <graphicData>
+      <texPath>Things/Item/AetherEcology/VoidPod</texPath>
+      <graphicClass>Graphic_Single</graphicClass>
+    </graphicData>
+    <statBases>
+      <MarketValue>5.5</MarketValue>
+      <Mass>0.03</Mass>
+      <Flammability>0.5</Flammability>
+      <DeteriorationRate>1.5</DeteriorationRate>
+    </statBases>
+    <thingCategories><li>PlantMatter</li></thingCategories>
+    <stackLimit>75</stackLimit>
+  </ThingDef>
+
+  <ThingDef ParentName="ResourceBase">
+    <defName>TM_AE_AmberBerry</defName>
+    <label>amber berries</label>
+    <description>Warm golden-amber berry clusters harvested from amber hops. Calms erratic energy; used in Aether Medicine to stabilize Wild Aether Infection and ferment Aether Wine.</description>
+    <graphicData>
+      <texPath>Things/Item/AetherEcology/AmberBerry</texPath>
+      <graphicClass>Graphic_Single</graphicClass>
+    </graphicData>
+    <statBases>
+      <MarketValue>5.0</MarketValue>
+      <Mass>0.03</Mass>
+      <Flammability>0.6</Flammability>
+      <DeteriorationRate>2.0</DeteriorationRate>
+    </statBases>
+    <thingCategories><li>PlantMatter</li></thingCategories>
+    <stackLimit>75</stackLimit>
+  </ThingDef>
+
+  <ThingDef ParentName="ResourceBase">
+    <defName>TM_AE_LightleafBud</defName>
+    <label>lightleaf buds</label>
+    <description>Luminous emerald-cyan buds rich in gentle Anima vitality. Used in Aether Medicine to brew Lightleaf Infusion against Necrotic Blight, soothing Anima Tea, and Aether Brandy.</description>
+    <graphicData>
+      <texPath>Things/Item/AetherEcology/LightleafBud</texPath>
+      <graphicClass>Graphic_Single</graphicClass>
+    </graphicData>
+    <statBases>
+      <MarketValue>5.5</MarketValue>
+      <Mass>0.03</Mass>
+      <Flammability>0.6</Flammability>
+      <DeteriorationRate>2.0</DeteriorationRate>
+    </statBases>
+    <thingCategories><li>PlantMatter</li></thingCategories>
+    <stackLimit>75</stackLimit>
+  </ThingDef>
+
+  <ThingDef ParentName="ResourceBase">
+    <defName>TM_AE_QuicksilverDew</defName>
+    <label>quicksilver dew</label>
+    <description>Condensed silvery-blue droplets collected from quicksilver moss in dense Aether. Used in Aether Medicine to restore depleted channels during Void Sickness.</description>
+    <graphicData>
+      <texPath>Things/Item/AetherEcology/QuicksilverDew</texPath>
+      <graphicClass>Graphic_Single</graphicClass>
+    </graphicData>
+    <statBases>
+      <MarketValue>6.5</MarketValue>
+      <Mass>0.04</Mass>
+      <Flammability>0.1</Flammability>
+      <DeteriorationRate>1.0</DeteriorationRate>
+    </statBases>
+    <thingCategories><li>PlantMatter</li></thingCategories>
+    <stackLimit>75</stackLimit>
+  </ThingDef>
+
+  <ThingDef ParentName="ResourceBase">
+    <defName>TM_AE_SolventResin</defName>
+    <label>solvent resin</label>
+    <description>Translucent golden-teal crystalline sap drawn from weeping resin flowers. Used in Aether Medicine to dissolve Arcane Crystallosis deposits.</description>
+    <graphicData>
+      <texPath>Things/Item/AetherEcology/SolventResin</texPath>
+      <graphicClass>Graphic_Single</graphicClass>
+    </graphicData>
+    <statBases>
+      <MarketValue>7.0</MarketValue>
+      <Mass>0.05</Mass>
+      <Flammability>0.9</Flammability>
+      <DeteriorationRate>0.5</DeteriorationRate>
+    </statBases>
+    <thingCategories><li>PlantMatter</li></thingCategories>
+    <stackLimit>75</stackLimit>
+  </ThingDef>
+
+  <!-- ===== Medicinal flora plants ===== -->
+  <ThingDef ParentName="TM_AE_FloraBase">
+    <defName>TM_AE_BitterVoidvine</defName>
+    <label>bitter voidvine</label>
+    <description>A hardy obsidian-violet vine that thrives in Void Haze or low-density Aether (+65% growth). Yields bitter void pods for Aether Medicine.</description>
+    <graphicData>
+      <texPath>Things/Plant/AetherEcology/BitterVoidvine</texPath>
+      <graphicClass>Graphic_Single</graphicClass>
+    </graphicData>
+    <plant>
+      <growDays>5.0</growDays>
+      <growMinGlow>0.0</growMinGlow>
+      <harvestYield>6</harvestYield>
+      <harvestedThingDef>TM_AE_VoidPod</harvestedThingDef>
+      <fertilitySensitivity>0.45</fertilitySensitivity>
+    </plant>
+    <modExtensions>
+      <li Class="TorannMagic.AetherEcology.AetherFloraExtension">
+        <preferredImpuritySlot>3</preferredImpuritySlot>
+        <minPreferredStrength>0.04</minPreferredStrength>
+        <affinityGrowthMult>1.65</affinityGrowthMult>
+        <baseGrowthMult>0.85</baseGrowthMult>
+      </li>
+    </modExtensions>
+  </ThingDef>
+
+  <ThingDef ParentName="TM_AE_FloraBase">
+    <defName>TM_AE_AmberHop</defName>
+    <label>amber hop</label>
+    <description>A climbing golden hop vine that thrives in balanced, calm Aether (40-140% density, +60% growth). Yields amber berries for stabilizers, ale, and wine.</description>
+    <graphicData>
+      <texPath>Things/Plant/AetherEcology/AmberHop</texPath>
+      <graphicClass>Graphic_Single</graphicClass>
+    </graphicData>
+    <plant>
+      <growDays>5.5</growDays>
+      <growMinGlow>0.3</growMinGlow>
+      <harvestYield>7</harvestYield>
+      <harvestedThingDef>TM_AE_AmberBerry</harvestedThingDef>
+      <fertilitySensitivity>0.75</fertilitySensitivity>
+    </plant>
+    <modExtensions>
+      <li Class="TorannMagic.AetherEcology.AetherFloraExtension">
+        <minPreferredDensity>0.4</minPreferredDensity>
+        <maxPreferredDensity>1.4</maxPreferredDensity>
+        <affinityGrowthMult>1.60</affinityGrowthMult>
+        <baseGrowthMult>0.85</baseGrowthMult>
+      </li>
+    </modExtensions>
+  </ThingDef>
+
+  <ThingDef ParentName="TM_AE_FloraBase">
+    <defName>TM_AE_Lightleaf</defName>
+    <label>lightleaf</label>
+    <description>A luminous mint-emerald medicinal bush that thrives in Anima Grace air (+65% growth) and gently purifies nearby Necrotic Miasma. Yields lightleaf buds.</description>
+    <graphicData>
+      <texPath>Things/Plant/AetherEcology/Lightleaf</texPath>
+      <graphicClass>Graphic_Single</graphicClass>
+    </graphicData>
+    <plant>
+      <growDays>6.0</growDays>
+      <growMinGlow>0.25</growMinGlow>
+      <harvestYield>6</harvestYield>
+      <harvestedThingDef>TM_AE_LightleafBud</harvestedThingDef>
+      <fertilitySensitivity>0.7</fertilitySensitivity>
+    </plant>
+    <modExtensions>
+      <li Class="TorannMagic.AetherEcology.AetherFloraExtension">
+        <preferredImpuritySlot>2</preferredImpuritySlot>
+        <minPreferredStrength>0.04</minPreferredStrength>
+        <affinityGrowthMult>1.65</affinityGrowthMult>
+        <baseGrowthMult>0.85</baseGrowthMult>
+        <purifiesNecrotic>true</purifiesNecrotic>
+      </li>
+    </modExtensions>
+  </ThingDef>
+
+  <ThingDef ParentName="TM_AE_FloraBase">
+    <defName>TM_AE_QuicksilverMoss</defName>
+    <label>quicksilver moss</label>
+    <description>A shimmering silvery-blue moss that thrives in dense Aether (115%+ density, +70% growth). Yields quicksilver dew used to treat Void Sickness.</description>
+    <graphicData>
+      <texPath>Things/Plant/AetherEcology/QuicksilverMoss</texPath>
+      <graphicClass>Graphic_Single</graphicClass>
+    </graphicData>
+    <plant>
+      <growDays>6.0</growDays>
+      <growMinGlow>0.1</growMinGlow>
+      <harvestYield>5</harvestYield>
+      <harvestedThingDef>TM_AE_QuicksilverDew</harvestedThingDef>
+      <fertilitySensitivity>0.4</fertilitySensitivity>
+    </plant>
+    <modExtensions>
+      <li Class="TorannMagic.AetherEcology.AetherFloraExtension">
+        <minPreferredDensity>1.15</minPreferredDensity>
+        <affinityGrowthMult>1.70</affinityGrowthMult>
+        <baseGrowthMult>0.80</baseGrowthMult>
+      </li>
+    </modExtensions>
+  </ThingDef>
+
+  <ThingDef ParentName="TM_AE_FloraBase">
+    <defName>TM_AE_WeepingResin</defName>
+    <label>weeping resin flower</label>
+    <description>A slow-growing bronze-barked flower that exudes golden-teal solvent resin capable of dissolving crystal deposits in mana channels.</description>
+    <graphicData>
+      <texPath>Things/Plant/AetherEcology/WeepingResin</texPath>
+      <graphicClass>Graphic_Single</graphicClass>
+    </graphicData>
+    <plant>
+      <growDays>7.0</growDays>
+      <growMinGlow>0.2</growMinGlow>
+      <harvestYield>4</harvestYield>
+      <harvestedThingDef>TM_AE_SolventResin</harvestedThingDef>
+      <fertilitySensitivity>0.55</fertilitySensitivity>
+    </plant>
+    <modExtensions>
+      <li Class="TorannMagic.AetherEcology.AetherFloraExtension">
+        <minPreferredDensity>0.8</minPreferredDensity>
+        <maxPreferredDensity>2.2</maxPreferredDensity>
+        <affinityGrowthMult>1.55</affinityGrowthMult>
+        <baseGrowthMult>0.85</baseGrowthMult>
+      </li>
+    </modExtensions>
+  </ThingDef>
 </Defs>
