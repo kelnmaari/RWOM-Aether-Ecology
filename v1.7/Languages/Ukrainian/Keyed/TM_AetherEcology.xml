@@ -1,0 +1,6 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LanguageData>
+  <TM_AE_ResonancePlanter_PlaceCount>Підходящої ефірної флори в зоні 5×5: {0}</TM_AE_ResonancePlanter_PlaceCount>
+  <TM_AE_ResonancePlanter_ActiveCount>Прискорює ріст {0} рослин Aether Ecology (+25%, зона 5×5).</TM_AE_ResonancePlanter_ActiveCount>
+  <TM_AE_ResonancePlanter_NoTargets>У зоні 5×5 немає флори Aether Ecology (не діє на парацит і ванільні культури).</TM_AE_ResonancePlanter_NoTargets>
+</LanguageData>

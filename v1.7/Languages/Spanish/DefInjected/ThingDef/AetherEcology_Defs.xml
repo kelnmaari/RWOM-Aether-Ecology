@@ -11,7 +11,7 @@
   <TM_AE_VoidTendril.label>enredadera del vacío</TM_AE_VoidTendril.label>
   <TM_AE_VoidTendril.description>Un arbusto cristalino que prospera en Bruma del vacío o en vacío antimágico (+75%). Produce un cristal de maná del vacío.</TM_AE_VoidTendril.description>
   <TM_AE_ResonancePlanter.label>macetero resonante</TM_AE_ResonancePlanter.label>
-  <TM_AE_ResonancePlanter.description>Macetero de piedra grabado con runas de latón que acelera el crecimiento de la flora etérea en un +25% en un radio de 2 casillas.</TM_AE_ResonancePlanter.description>
+  <TM_AE_ResonancePlanter.description>Macetero de piedra con runas de latón fabricado con cualquier bloque de piedra. Atrae Éter suave al suelo cercano y acelera el crecimiento de la flora de Aether Ecology en un +25% en un área de 5×5 (no afecta al Espino Paracita ni a los cultivos vanilla).</TM_AE_ResonancePlanter.description>
   <TM_AE_VoidPod.label>vainas amargas del vacío</TM_AE_VoidPod.label>
   <TM_AE_VoidPod.description>Vainas violeta oscuro que crecen en bruma del vacío o éter débil. Se usan en Aether Medicine contra parásitos de éter, amargos y ginebra del vacío.</TM_AE_VoidPod.description>
   <TM_AE_AmberBerry.label>bayas de ámbar</TM_AE_AmberBerry.label>

@@ -11,7 +11,7 @@
   <TM_AE_VoidTendril.label>虚空ツル</TM_AE_VoidTendril.label>
   <TM_AE_VoidTendril.description>虚空霞や反魔法真空の中で育つ結晶性の低木（+75%）。虚空のマナ結晶が得られます。</TM_AE_VoidTendril.description>
   <TM_AE_ResonancePlanter.label>共鳴プランター</TM_AE_ResonancePlanter.label>
-  <TM_AE_ResonancePlanter.description>真鍮のルーンを刻んだ石造のプランター。半径2セル内のエーテル植物の成長速度を +25% 促進します。</TM_AE_ResonancePlanter.description>
+  <TM_AE_ResonancePlanter.description>任意の石材ブロックで作れる真鍮ルーンのプランター。周囲の土壌に穏やかなエーテルを引き込み、5×5範囲内のAether Ecologyエーテル植物の成長速度を +25% 促進します（パラサイトイバラやバニラ作物には効果なし）。</TM_AE_ResonancePlanter.description>
   <TM_AE_VoidPod.label>苦い虚無のさや</TM_AE_VoidPod.label>
   <TM_AE_VoidPod.description>虚無の霧や希薄なエーテルで育つ濃紫のさや。苦味と浄化作用があり、Aether Medicineでエーテル寄生虫の駆除やビターズ・ジンの醸造に使われます。</TM_AE_VoidPod.description>
   <TM_AE_AmberBerry.label>琥珀の果実</TM_AE_AmberBerry.label>

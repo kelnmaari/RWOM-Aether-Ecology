@@ -146,13 +146,14 @@
   <ThingDef ParentName="BuildingBase">
     <defName>TM_AE_ResonancePlanter</defName>
     <label>resonance planter</label>
-    <description>A carved stone-and-brass planter conduit that draws gentle Aether into nearby soil, boosting Aether flora growth by +25% within 2 tiles.</description>
+    <description>A carved stone-and-brass planter conduit made from any stone blocks. Draws gentle Aether into nearby soil and boosts Aether Ecology flora growth by +25% in a 5×5 area around it (does not affect Paracyte Thornbush or vanilla crops).</description>
     <thingClass>TorannMagic.AetherEcology.Building_ResonancePlanter</thingClass>
     <tickerType>Long</tickerType>
     <graphicData>
       <texPath>Buildings/AetherEcology/ResonancePlanter</texPath>
       <graphicClass>Graphic_Single</graphicClass>
       <drawSize>(1.05,1.05)</drawSize>
+      <ignoreThingDrawColor>true</ignoreThingDrawColor>
     </graphicData>
     <altitudeLayer>Building</altitudeLayer>
     <passability>PassThroughOnly</passability>
@@ -163,12 +164,18 @@
       <WorkToBuild>900</WorkToBuild>
       <Flammability>0.1</Flammability>
     </statBases>
+    <defaultStuff>BlocksGranite</defaultStuff>
+    <stuffCategories>
+      <li>Stony</li>
+    </stuffCategories>
+    <costStuffCount>25</costStuffCount>
     <costList>
-      <BlocksGranite>25</BlocksGranite>
       <RawMagicyte>20</RawMagicyte>
     </costList>
     <designationCategory>TM_RWoM</designationCategory>
-    <specialDisplayRadius>2.8</specialDisplayRadius>
+    <placeWorkers>
+      <li>TorannMagic.AetherEcology.PlaceWorker_ResonancePlanter</li>
+    </placeWorkers>
   </ThingDef>
 
   <!-- ===== Medicinal flora reagents (used by RWoM: Aether Medicine when Ecology is active) ===== -->

@@ -1,0 +1,6 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LanguageData>
+  <TM_AE_ResonancePlanter_PlaceCount>5×5 范围内匹配的以太植物：{0}</TM_AE_ResonancePlanter_PlaceCount>
+  <TM_AE_ResonancePlanter_ActiveCount>正在加速 {0} 株 Aether Ecology 植物（生长 +25%，5×5 范围）。</TM_AE_ResonancePlanter_ActiveCount>
+  <TM_AE_ResonancePlanter_NoTargets>5×5 范围内没有 Aether Ecology 植物（不影响寄生荆棘或原版作物）。</TM_AE_ResonancePlanter_NoTargets>
+</LanguageData>

@@ -1,0 +1,6 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LanguageData>
+  <TM_AE_ResonancePlanter_PlaceCount>Подходящей эфирной флоры в зоне 5×5: {0}</TM_AE_ResonancePlanter_PlaceCount>
+  <TM_AE_ResonancePlanter_ActiveCount>Ускоряет рост {0} растений Aether Ecology (+25%, зона 5×5).</TM_AE_ResonancePlanter_ActiveCount>
+  <TM_AE_ResonancePlanter_NoTargets>В зоне 5×5 нет флоры Aether Ecology (не действует на парацит и ванильные культуры).</TM_AE_ResonancePlanter_NoTargets>
+</LanguageData>

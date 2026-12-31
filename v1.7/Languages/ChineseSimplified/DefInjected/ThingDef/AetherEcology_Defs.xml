@@ -11,7 +11,7 @@
   <TM_AE_VoidTendril.label>虚空藤</TM_AE_VoidTendril.label>
   <TM_AE_VoidTendril.description>在虚空迷雾或反魔力真空中生长的晶质灌木（+75%）。可收获虚空魔力水晶。</TM_AE_VoidTendril.description>
   <TM_AE_ResonancePlanter.label>共鸣花盆</TM_AE_ResonancePlanter.label>
-  <TM_AE_ResonancePlanter.description>刻有黄铜符文的石制花盆，使半径 2 格内的以太植物生长速度提升 +25%。</TM_AE_ResonancePlanter.description>
+  <TM_AE_ResonancePlanter.description>可用任意石砖建造的刻有黄铜符文的花盆。可将柔和的以太引入周围土壤，使 5×5 范围内的 Aether Ecology 以太植物生长速度提升 +25%（不影响寄生荆棘或原版作物）。</TM_AE_ResonancePlanter.description>
   <TM_AE_VoidPod.label>苦涩虚空荚</TM_AE_VoidPod.label>
   <TM_AE_VoidPod.description>生长于虚空雾气或稀薄以太中的深紫色豆荚。味苦具净化力；用于在 Aether Medicine 中驱除以太寄生虫，也可酿造虚空苦酒与虚空金酒。</TM_AE_VoidPod.description>
   <TM_AE_AmberBerry.label>琥珀浆果</TM_AE_AmberBerry.label>

@@ -11,7 +11,7 @@
   <TM_AE_VoidTendril.label>gavinha do vazio</TM_AE_VoidTendril.label>
   <TM_AE_VoidTendril.description>Um arbusto cristalino que prospera na Névoa do Vazio ou em vácuo antimágico (+75%). Produz um Cristal de Mana do Vazio.</TM_AE_VoidTendril.description>
   <TM_AE_ResonancePlanter.label>vaso ressonador</TM_AE_ResonancePlanter.label>
-  <TM_AE_ResonancePlanter.description>Um vaso de pedra com runas de latão que acelera o crescimento da flora etérea em +25% em um raio de 2 células.</TM_AE_ResonancePlanter.description>
+  <TM_AE_ResonancePlanter.description>Um vaso de pedra com runas de latão feito com qualquer bloco de pedra. Atrai Éter suave para o solo próximo e acelera o crescimento da flora de Aether Ecology em +25% em uma área 5×5 (não afeta o Espinheiro-Paracita nem plantas vanilla).</TM_AE_ResonancePlanter.description>
   <TM_AE_VoidPod.label>vagens amargas do vazio</TM_AE_VoidPod.label>
   <TM_AE_VoidPod.description>Vagens roxas escuras que crescem na névoa do vazio ou éter fraco. Usadas em Aether Medicine contra parasitas de éter, bitter e gim do vazio.</TM_AE_VoidPod.description>
   <TM_AE_AmberBerry.label>bagas de âmbar</TM_AE_AmberBerry.label>

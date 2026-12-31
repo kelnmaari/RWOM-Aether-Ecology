@@ -11,7 +11,7 @@
   <TM_AE_VoidTendril.label>пустотная лоза</TM_AE_VoidTendril.label>
   <TM_AE_VoidTendril.description>Кристаллический кустарник, растущий в дымке Бездны или антимагическом вакууме (+75%). Даёт пустотный кристалл маны.</TM_AE_VoidTendril.description>
   <TM_AE_ResonancePlanter.label>кадка-резонатор</TM_AE_ResonancePlanter.label>
-  <TM_AE_ResonancePlanter.description>Каменная кадка с латунными рунами, ускоряющая рост эфирной флоры на +25% в радиусе 2 клеток.</TM_AE_ResonancePlanter.description>
+  <TM_AE_ResonancePlanter.description>Кадка с латунными рунами, которую можно построить из любого камня. Мягко насыщает почву Эфиром и ускоряет рост флоры Aether Ecology на +25% в зоне 5×5 вокруг (не действует на парацитовый терновник и ванильные культуры).</TM_AE_ResonancePlanter.description>
   <TM_AE_VoidPod.label>горькие стручки пустоты</TM_AE_VoidPod.label>
   <TM_AE_VoidPod.description>Тёмно-фиолетовые стручки, растущие в дымке Бездны или слабом эфире. Горькие и очищающие; используются в Aether Medicine против эфирных паразитов, а также для горькой настойки и пустотного джина.</TM_AE_VoidPod.description>
   <TM_AE_AmberBerry.label>янтарные ягоды</TM_AE_AmberBerry.label>

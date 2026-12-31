@@ -1,0 +1,6 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LanguageData>
+  <TM_AE_ResonancePlanter_PlaceCount>5×5 alandaki uyumlu Eter bitkisi: {0}</TM_AE_ResonancePlanter_PlaceCount>
+  <TM_AE_ResonancePlanter_ActiveCount>{0} Aether Ecology bitkisi güçlendiriliyor (+%25 büyüme, 5×5 alan).</TM_AE_ResonancePlanter_ActiveCount>
+  <TM_AE_ResonancePlanter_NoTargets>5×5 alanda Aether Ecology bitkisi yok (Paracyte veya vanilya ekinlerini etkilemez).</TM_AE_ResonancePlanter_NoTargets>
+</LanguageData>

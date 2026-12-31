@@ -1,4 +1,6 @@
 using System;
+using System.Collections.Generic;
+using System.Text;
 using RimWorld;
 using TorannMagic.AetherFlow;
 using UnityEngine;
@@ -82,7 +84,7 @@ namespace TorannMagic.AetherEcology
 
         private static bool HasNearbyResonancePlanter(Map map, IntVec3 pos)
         {
-            int rad = 2;
+            int rad = Building_ResonancePlanter.EffectRadius;
             for (int dx = -rad; dx <= rad; dx++)
             for (int dz = -rad; dz <= rad; dz++)
             {
@@ -101,10 +103,32 @@ namespace TorannMagic.AetherEcology
 
     /// <summary>
     /// 1x1 stone-and-brass resonance planter that boosts nearby Aether flora (+25% growth)
-    /// and slowly nourishes its tile with gentle Anima-tinted Aether.
+    /// within a 5x5 area (radius 2 in each axis) and slowly nourishes its tile with gentle
+    /// Anima-tinted Aether. Accepts any stone blocks without recoloring its brass-rune sprite.
     /// </summary>
     public class Building_ResonancePlanter : Building
     {
+        public const int EffectRadius = 2;
+
+        private static readonly Color AreaEdgeColor = new Color(0.70f, 0.86f, 0.92f, 0.65f);
+        private static readonly Color PlantHighlightColor = new Color(0.32f, 0.95f, 0.50f, 0.95f);
+
+        public override Color DrawColor => Color.white;
+
+        public override void ExposeData()
+        {
+            base.ExposeData();
+            if (Scribe.mode == LoadSaveMode.PostLoadInit && Stuff == null)
+            {
+                ThingDef fallback = def?.defaultStuff
+                    ?? DefDatabase<ThingDef>.GetNamedSilentFail("BlocksGranite");
+                if (fallback != null)
+                {
+                    SetStuffDirect(fallback);
+                }
+            }
+        }
+
         public override void TickLong()
         {
             base.TickLong();
@@ -115,6 +139,119 @@ namespace TorannMagic.AetherEcology
             if (solver.SampleIndex(idx).Density < 1.15f)
                 solver.AddDensityImmediate(idx, 0.04f);
             solver.AddImpurityImmediate(idx, TMAetherImpurityRegistry.SlotAnimaGrace, 0.01f);
+        }
+
+        public static List<IntVec3> GetEffectCells(IntVec3 center, Map map)
+        {
+            var cells = new List<IntVec3>((EffectRadius * 2 + 1) * (EffectRadius * 2 + 1));
+            if (map == null) return cells;
+            for (int dx = -EffectRadius; dx <= EffectRadius; dx++)
+            for (int dz = -EffectRadius; dz <= EffectRadius; dz++)
+            {
+                IntVec3 c = new IntVec3(center.x + dx, 0, center.z + dz);
+                if (c.InBounds(map))
+                    cells.Add(c);
+            }
+            return cells;
+        }
+
+        public static List<IntVec3> GetCompatiblePlantCells(IntVec3 center, Map map, out int compatibleCount)
+        {
+            compatibleCount = 0;
+            var cells = new List<IntVec3>();
+            if (map == null) return cells;
+            for (int dx = -EffectRadius; dx <= EffectRadius; dx++)
+            for (int dz = -EffectRadius; dz <= EffectRadius; dz++)
+            {
+                IntVec3 c = new IntVec3(center.x + dx, 0, center.z + dz);
+                if (!c.InBounds(map)) continue;
+                var list = c.GetThingList(map);
+                bool addedCell = false;
+                for (int i = 0; i < list.Count; i++)
+                {
+                    if (list[i] is Plant_AetherFlora plant && !plant.Destroyed)
+                    {
+                        compatibleCount++;
+                        if (!addedCell)
+                        {
+                            cells.Add(c);
+                            addedCell = true;
+                        }
+                    }
+                }
+            }
+            return cells;
+        }
+
+        public static void DrawResonanceOverlay(IntVec3 center, Map map)
+        {
+            if (map == null) return;
+            var areaCells = GetEffectCells(center, map);
+            if (areaCells.Count > 0)
+                GenDraw.DrawFieldEdges(areaCells, AreaEdgeColor);
+
+            var plantCells = GetCompatiblePlantCells(center, map, out _);
+            if (plantCells.Count > 0)
+                GenDraw.DrawFieldEdges(plantCells, PlantHighlightColor);
+        }
+
+        public override void DrawExtraSelectionOverlays()
+        {
+            base.DrawExtraSelectionOverlays();
+            if (Spawned && Map != null)
+                DrawResonanceOverlay(Position, Map);
+        }
+
+        public override string GetInspectString()
+        {
+            string baseText = base.GetInspectString();
+            if (!Spawned || Map == null) return baseText;
+
+            GetCompatiblePlantCells(Position, Map, out int compatibleCount);
+            string statusLine = compatibleCount > 0
+                ? "TM_AE_ResonancePlanter_ActiveCount".Translate(compatibleCount).ToString()
+                : "TM_AE_ResonancePlanter_NoTargets".Translate().ToString();
+
+            var sb = new StringBuilder();
+            if (!string.IsNullOrEmpty(baseText))
+            {
+                sb.AppendLine(baseText);
+            }
+            sb.Append(statusLine);
+            return sb.ToString();
+        }
+    }
+
+    public class PlaceWorker_ResonancePlanter : PlaceWorker
+    {
+        private static readonly Color ActiveTextColor = new Color(0.55f, 1f, 0.65f);
+        private static readonly Color EmptyTextColor = new Color(0.95f, 0.85f, 0.55f);
+
+        public override void DrawGhost(ThingDef def, IntVec3 center, Rot4 rot, Color ghostCol, Thing thing = null)
+        {
+            Building_ResonancePlanter.DrawResonanceOverlay(center, Find.CurrentMap);
+        }
+
+        public override void DrawPlaceMouseAttachments(float curX, ref float curY, BuildableDef def, IntVec3 center, Rot4 rot)
+        {
+            Map map = Find.CurrentMap;
+            if (map == null) return;
+
+            Building_ResonancePlanter.GetCompatiblePlantCells(center, map, out int compatibleCount);
+            string text = compatibleCount > 0
+                ? "TM_AE_ResonancePlanter_PlaceCount".Translate(compatibleCount).ToString()
+                : "TM_AE_ResonancePlanter_NoTargets".Translate().ToString();
+
+            GameFont prevFont = Text.Font;
+            Color prevColor = GUI.color;
+            Text.Font = GameFont.Small;
+            GUI.color = compatibleCount > 0 ? ActiveTextColor : EmptyTextColor;
+            float width = Mathf.Max(220f, Text.CalcSize(text).x + 8f);
+            float height = Text.CalcHeight(text, width);
+            Widgets.Label(new Rect(curX, curY, width, height), text);
+            curY += height + 2f;
+            GUI.color = prevColor;
+            Text.Font = prevFont;
         }
     }
 }

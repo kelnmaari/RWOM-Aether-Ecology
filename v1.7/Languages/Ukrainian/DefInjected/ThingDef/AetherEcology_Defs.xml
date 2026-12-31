@@ -11,7 +11,7 @@
   <TM_AE_VoidTendril.label>порожнечна лоза</TM_AE_VoidTendril.label>
   <TM_AE_VoidTendril.description>Кристалічний чагарник, що росте в серпанку Порожнечі або антимагічному вакуумі (+75%). Дає кристал мани Порожнечі.</TM_AE_VoidTendril.description>
   <TM_AE_ResonancePlanter.label>діжка-резонатор</TM_AE_ResonancePlanter.label>
-  <TM_AE_ResonancePlanter.description>Кам’яна діжка з латунними рунами, що прискорює ріст ефірної флори на +25% у радіусі 2 клітинок.</TM_AE_ResonancePlanter.description>
+  <TM_AE_ResonancePlanter.description>Діжка з латунними рунами, яку можна збудувати з будь-якого каменю. М’яко насичує ґрунт Ефіром і прискорює ріст флори Aether Ecology на +25% у зоні 5×5 навколо (не діє на парацитовий терен і ванільні культури).</TM_AE_ResonancePlanter.description>
   <TM_AE_VoidPod.label>гіркі стручки порожнечі</TM_AE_VoidPod.label>
   <TM_AE_VoidPod.description>Темно-фіолетові стручки, що ростуть у серпанку Порожнечі або слабкому ефірі. Використовуються в Aether Medicine проти ефірних паразитів, для гіркої настоянки та порожнечного джину.</TM_AE_VoidPod.description>
   <TM_AE_AmberBerry.label>бурштинові ягоди</TM_AE_AmberBerry.label>

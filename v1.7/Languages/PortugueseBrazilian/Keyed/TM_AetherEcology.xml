@@ -1,0 +1,6 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LanguageData>
+  <TM_AE_ResonancePlanter_PlaceCount>Flora etérea compatível na área 5×5: {0}</TM_AE_ResonancePlanter_PlaceCount>
+  <TM_AE_ResonancePlanter_ActiveCount>Acelerando {0} planta(s) de Aether Ecology (+25% crescimento, área 5×5).</TM_AE_ResonancePlanter_ActiveCount>
+  <TM_AE_ResonancePlanter_NoTargets>Nenhuma flora de Aether Ecology na área 5×5 (não afeta Paracyte nem plantas vanilla).</TM_AE_ResonancePlanter_NoTargets>
+</LanguageData>

@@ -1,0 +1,6 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LanguageData>
+  <TM_AE_ResonancePlanter_PlaceCount>5×5 範囲内の対象エーテル植物：{0}</TM_AE_ResonancePlanter_PlaceCount>
+  <TM_AE_ResonancePlanter_ActiveCount>{0} 株の Aether Ecology 植物を加速中（成長 +25%、5×5 範囲）。</TM_AE_ResonancePlanter_ActiveCount>
+  <TM_AE_ResonancePlanter_NoTargets>5×5 範囲内に Aether Ecology 植物がありません（パラサイトやバニラ作物には効果なし）。</TM_AE_ResonancePlanter_NoTargets>
+</LanguageData>
