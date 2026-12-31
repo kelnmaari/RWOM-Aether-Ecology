@@ -54,6 +54,21 @@ namespace TorannMagic.AetherEcology
             if (HasNearbyResonancePlanter(Map, Position))
                 mult += 0.25f;
 
+            // Optional Elemental-Aether channel synergies (slots 4-7, zero dependency)
+            int sFire = TMAetherImpurityRegistry.GetSlotIndex("TM_EA_Impurity_Fire");
+            int sFrost = TMAetherImpurityRegistry.GetSlotIndex("TM_EA_Impurity_Frost");
+            int sLightning = TMAetherImpurityRegistry.GetSlotIndex("TM_EA_Impurity_Lightning");
+            int sGale = TMAetherImpurityRegistry.GetSlotIndex("TM_EA_Impurity_Gale");
+            bool fireActive = sFire >= 0 && s.GetImpurity(sFire) >= 0.12f;
+            bool frostActive = sFrost >= 0 && s.GetImpurity(sFrost) >= 0.12f;
+            bool lightningActive = sLightning >= 0 && s.GetImpurity(sLightning) >= 0.12f;
+            bool galeActive = sGale >= 0 && s.GetImpurity(sGale) >= 0.12f;
+
+            if (fireActive && def.defName is "TM_AE_AmberHop" or "TM_AE_Lightleaf")
+                mult += 0.20f;
+            if (lightningActive && def.defName == "TM_AE_Wildbloom")
+                mult += 0.15f;
+
             if (mult > 1f && Growth < 1f && def.plant.growDays > 0f)
             {
                 float baseDelta = 2000f / (def.plant.growDays * 60000f);
@@ -63,13 +78,21 @@ namespace TorannMagic.AetherEcology
             if (FloraExt.purifiesNecrotic && Growth > 0.35f)
             {
                 solver.ConsumeImpurityImmediate(idx, TMAetherImpurityRegistry.SlotNecrotic, 0.015f);
-                solver.AddImpurityImmediate(idx, TMAetherImpurityRegistry.SlotAnimaGrace, 0.012f);
+                solver.AddImpurityImmediate(idx, TMAetherImpurityRegistry.SlotAnimaGrace, frostActive ? 0.020f : 0.012f);
             }
 
-            if (FloraExt.wildSparkChance > 0f && s.Impurity1 > 0.45f && Rand.Chance(FloraExt.wildSparkChance))
+            float sparkChance = lightningActive ? FloraExt.wildSparkChance * 1.5f : FloraExt.wildSparkChance;
+            if (sparkChance > 0f && s.Impurity1 > 0.45f && Rand.Chance(sparkChance))
             {
                 FleckMaker.ThrowMicroSparks(Position.ToVector3Shifted(), Map);
                 solver.AddDensityImmediate(idx, 0.08f);
+            }
+
+            if (galeActive && FloraExt.preferredImpuritySlot >= 0)
+            {
+                IntVec3 neighbor = Position + GenAdj.CardinalDirections[Rand.Range(0, 4)];
+                if (neighbor.InBounds(Map) && solver.InBounds(neighbor.x, neighbor.z))
+                    solver.AddImpurityImmediate(solver.CellToIndex(neighbor.x, neighbor.z), FloraExt.preferredImpuritySlot, 0.01f);
             }
         }
 
